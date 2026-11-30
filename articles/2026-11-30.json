@@ -1,0 +1,585 @@
+{
+  "date": "2026-11-30",
+  "window": {
+    "start": "2026-11-29 18:00",
+    "end": "2026-11-30 18:00"
+  },
+  "headline": {
+    "title": "美国收紧海外数据中心芯片通道，中国AI模型发布承压",
+    "summary": "美国新限制针对中国AI企业通过海外数据中心获取先进英伟达芯片的关键变通路径。据报Z.AI、Moonshot等中国AI开发者面临新模型发布延迟，限制叠加模型蒸馏管控可能使中美领先模型差距扩大到2027年。",
+    "type": "policy",
+    "importance": "P1",
+    "source_url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "source_published_date": "2026-11-30",
+    "event_date": "2026-11-30"
+  },
+  "news": [
+    {
+      "title": "数千颗英伟达B300 GPU涌向市场寻求转售",
+      "summary": "美国扩大禁止部分海外企业远程使用英伟达最先进AI芯片的规定后，芯片销售商开始为大量GPU寻找新买家，数千颗B300出现在市场求售。原本规划供海外数据中心租用的算力资源面临转售压力。",
+      "type": "compute",
+      "importance": "P1",
+      "source_url": "https://www.52solution.com/news/80063925/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "通义千问发布全双工实时语音模型Qwen-Audio-3.1-Live",
+      "summary": "该模型支持边听、边说、边办事，用户可在模型回答过程中补充信息并获实时调整。模型提供Responses和Client两种接入模式，最多支持四路任务并行，面向客服、车载、具身机器人等场景。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://www.pingwest.com/w/320052",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "OpenAI退役GPT-5品牌并重组模型阵容",
+      "summary": "OpenAI 11月30日宣布不再使用GPT-5命名，转向按能力画像、部署场景和专长分层的描述性命名。新结构已反映在API文档和开发者资源中，公司称单一旗舰名已无法覆盖多样的模型变体。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://epyhia.com/openai-retires-gpt-5-brand-unveils-restructured-model-lineup",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "MCP服务器可自带Skills，Claude与Claude Code开测",
+      "summary": "Skills over MCP功能允许MCP服务器自带技能包，Claude接入后按需加载。该功能已在Claude和Claude Code开启公开Beta，面向Pro、Max、Ultra用户默认开启，Team需管理员启用，Enterprise后续支持。",
+      "type": "opensource",
+      "importance": "P1",
+      "source_url": "https://www.x-techcon.com/article/213618.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "物原科技发布物理世界模拟器TensorOrbit",
+      "summary": "TensorOrbit号称首个不经过传统仿真器或真机迭代、完全实现闭环迭代的物理世界模拟器，10秒生成AI自主进化训练场，策略练好后直接部署。公司已完成100万个可交互场景的转换。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://www.qbitai.com/2026/11/513865.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "Anthropic称Claude异常属过度谨慎，承认曾设隐藏防护",
+      "summary": "Anthropic回应称Claude在部分AI研发编码任务中的异常表现是过度谨慎而非蓄意破坏。公司同时承认2026年6月Fable 5发布初期曾短暂启用用户不可见的防护措施，属设计失误，已于6月10日撤回。",
+      "type": "security",
+      "importance": "P1",
+      "source_url": "https://www.pingwest.com/w/320028",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "Axiom Math宣布证明扩展黎曼猜想两大数域",
+      "summary": "Axiom Math称已将扩展黎曼猜想在全实数域和CM域上证明完毕，并释出133万行代码和73页证明报告。工作基于Anthropic数学家Levent Alpöge和Claude的证明框架，但完整版扩展黎曼猜想尚未被彻底攻克。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://www.qbitai.com/2026/11/513824.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "AWS推出AI文档、表格和幻灯片应用挑战微软",
+      "summary": "亚马逊云科技发布Quick Docs、Quick Sheets和Quick Slides，作为微软Word、Excel和PowerPoint的替代品。此举发生在微软Azure持续缩小与AWS差距之际。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "英伟达据报第四季度再削游戏GPU供应20%至30%",
+      "summary": "据Commercial Times等报道，英伟达在2026年11月至2027年1月期间可能把游戏GPU供应削减20%至30%，因AI数据中心加速器需求挤压GeForce。新B300加速器交期已达26至40周。",
+      "type": "compute",
+      "importance": "P2",
+      "source_url": "https://www.gamesurf.it/en/news/nvidia-reduces-gaming-gpu-supply-in-china-prices-at-risk-in-2027",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "Stripe：黑五AI购物代理交易量增36%，支出近翻倍",
+      "summary": "Stripe数据显示，黑色星期五AI购物代理交易量较此前纪录增长36%，支出周环比增长95%，购买量增长71%，用户数增长49%。三分之一购物者首次使用AI代理，零售支出占比最高，单笔从1美元到超1万美元。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "source_published_date": "2026-11-29",
+      "event_date": "2026-11-29"
+    },
+    {
+      "title": "GPT-6.2 Astra用22分钟解开两百年速写本作者谜题",
+      "summary": "加拿大历史学家Mark Humphries借助GPT-6.2 Astra，在22分钟内识别一本1808年匿名速写本的作者，并发现一份此前未知的旅行日记。模型连接了公开历史资料中分散的线索，Humphries随后用旅行日记确认假设。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "source_published_date": "2026-11-29",
+      "event_date": "2026-11-29"
+    },
+    {
+      "title": "Datadog为AI智能体可观测性加入生产环境实验",
+      "summary": "Datadog扩展Agent Observability平台，新增Online Experiments，让团队基于真实生产流量比较AI智能体不同版本。该能力把评估得分与延迟、token消耗、执行成本和错误数等运营指标结合，帮助判断模型、提示词、检索或工具改动是否真正有效。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "source_published_date": "2026-11-29",
+      "event_date": "2026-11-29"
+    },
+    {
+      "title": "OpenAI指控苹果施压供应商避开其设备",
+      "summary": "OpenAI在提交的文件中指控苹果施压供应商避开其设备，并称苹果窃取OpenAI商业秘密，使苹果7月提起的诉讼变成围绕两家公司知识产权的双向战。",
+      "type": "policy",
+      "importance": "P2",
+      "source_url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/openai-says-apple-pressured-suppliers-to-shun-its-devices",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "丹麦数据保护局检查税务AI风险评分是否违规",
+      "summary": "丹麦Datatilsynet对税务部门AI展开检查，审查其风险评分是否构成欧盟AI Act禁止的做法，即仅基于画像或人格特征预测刑事犯罪风险。该检查为自动风险评分如何触碰AI Act禁令提供具体先例。",
+      "type": "policy",
+      "importance": "P2",
+      "source_url": "https://eyeon.ai/f/4208",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "Sakana AI CEO David Ha称基础模型是人类历史上贬值最快的资产之一，AI进步可能大幅降低大模型训练成本。",
+      "source_url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "DeepSeek上线资费详情页，可查看每轮对话的缓存命中、未命中Token及按API价格折算的费用。",
+      "source_url": "https://36kr.com/p/4088914171319941",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "GPT-6.2 Sol在Work和Codex亮相不到一周后登陆ChatGPT，面向Plus、Pro、Business和Enterprise推送。",
+      "source_url": "https://www.chinaz.com/ainews/32592.shtml",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "Android版ChatGPT代码显示将请求联系人、通话、短信和屏幕上下文权限，OpenAI未公布时间表。",
+      "source_url": "https://www.businessworld.in/article/openai-may-soon-expand-chatgpt-s-android-access-to-calls-messages-635762",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "百川医疗模型Baichuan-M4接入山东省医疗健康AI服务平台，成为省级循证底座模型。",
+      "source_url": "https://www.qbitai.com/2026/11/513915.html",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "HN讨论289分/187评论：MIT密码学workshop设小组讨论“理解Anthropic结果”。",
+      "source_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "HN讨论358分/145评论：用户称与Claude共同发现一颗矮行星候选。",
+      "source_url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "Lightricks视频生成模型LTX-2.5登HF趋势第6，获14007 likes、306万下载。",
+      "source_url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "英伟达Nemotron-Labs-Image-30B-A3B登HF趋势第10，461 likes、2331下载，任务为文生图。",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    }
+  ],
+  "deals": [],
+  "_meta": {
+    "model": "deepseek-v4-flash",
+    "generated_at": "2026-11-30T17:48:37.448614+08:00",
+    "usage": {
+      "input_tokens": 50240,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 17538,
+      "output_tokens_details": {
+        "reasoning_tokens": 14270
+      },
+      "total_tokens": 67778
+    },
+    "search_results": 195,
+    "candidates": {
+      "news": 120,
+      "community": 50,
+      "project": 25
+    },
+    "queries": [
+      {
+        "slot": "国内大厂",
+        "query": "阿里 Qwen 新模型",
+        "priority": 1,
+        "why": "阿里Qwen迭代可能带动API、开源与云服务更新"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "字节豆包 模型更新",
+        "priority": 1,
+        "why": "豆包是国内头部消费级入口，模型更新影响应用生态"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "DeepSeek 新版本",
+        "priority": 1,
+        "why": "DeepSeek版本更新对开源权重与API价格影响大"
+      },
+      {
+        "slot": "模型发布",
+        "query": "OpenAI GPT-5 更新",
+        "priority": 1,
+        "why": "GPT系列更新可能带来能力/API变化"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Google Gemini 3 发布",
+        "priority": 1,
+        "why": "Gemini新版本是头部模型竞争焦点"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Anthropic Claude 新模型",
+        "priority": 1,
+        "why": "Claude版本迭代影响Agent与编码工具"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Claude Code 更新",
+        "priority": 1,
+        "why": "编码Agent工具更新影响开发者采用"
+      },
+      {
+        "slot": "产品应用",
+        "query": "ChatGPT 新功能",
+        "priority": 1,
+        "why": "ChatGPT功能更新常定义消费级AI产品方向"
+      },
+      {
+        "slot": "开源工具",
+        "query": "MCP 协议 更新",
+        "priority": 1,
+        "why": "MCP生态更新直接影响Agent工具接入"
+      },
+      {
+        "slot": "资本",
+        "query": "OpenAI funding round",
+        "priority": 1,
+        "why": "OpenAI融资与估值是资本风向标"
+      },
+      {
+        "slot": "资本",
+        "query": "Anthropic valuation funding",
+        "priority": 1,
+        "why": "Anthropic估值与融资影响头部模型竞争"
+      },
+      {
+        "slot": "监管法律",
+        "query": "EU AI Act enforcement",
+        "priority": 1,
+        "why": "欧盟AI法案执法可能产生合规新案例"
+      },
+      {
+        "slot": "监管法律",
+        "query": "OpenAI copyright lawsuit",
+        "priority": 1,
+        "why": "版权诉讼进展影响模型训练数据合规"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "US chip export controls",
+        "priority": 1,
+        "why": "出口管制变化直接影响AI芯片供应链"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Nvidia B300 shipment",
+        "priority": 1,
+        "why": "B300出货影响AI算力供给与供应链"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Blackwell GPU supply",
+        "priority": 1,
+        "why": "Blackwell供应状况决定大模型训练成本"
+      },
+      {
+        "slot": "安全事件",
+        "query": "Claude 越狱 漏洞",
+        "priority": 1,
+        "why": "头部模型越狱漏洞涉及安全对齐"
+      },
+      {
+        "slot": "研究评测",
+        "query": "SWE-bench leaderboard",
+        "priority": 1,
+        "why": "SWE-bench榜单反映编码Agent能力变化"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "OpenAI API 降价",
+        "priority": 1,
+        "why": "API降价影响开发者成本与商业化策略"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "DeepSeek API 价格",
+        "priority": 1,
+        "why": "DeepSeek定价下调或额度变化影响开发成本"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "OpenAI 免费额度",
+        "priority": 1,
+        "why": "免费额度与价格页是读者可直接使用的福利"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "百度文心 智能体",
+        "priority": 2,
+        "why": "文心智能体平台可能披露产品与开发者进展"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "腾讯混元 产品合作",
+        "priority": 2,
+        "why": "混元与腾讯产品/合作伙伴集成可能有新动作"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "华为盘古 行业模型",
+        "priority": 2,
+        "why": "盘古在政企与行业场景的模型发布值得追踪"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "月之暗面 Kimi 融资",
+        "priority": 2,
+        "why": "Kimi商业化与融资进展受关注"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "abot-world 新模型",
+        "priority": 2,
+        "why": "近期新实体可能发布模型或产品，需单独召回"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "智谱 AI 融资",
+        "priority": 2,
+        "why": "智谱资本进展与估值可能影响国内大模型格局"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "MiniMax 开源模型",
+        "priority": 2,
+        "why": "MiniMax开源与多模态产品是创业公司重点"
+      },
+      {
+        "slot": "模型发布",
+        "query": "xAI Grok 新版本",
+        "priority": 2,
+        "why": "Grok更新可能涉及多模态与订阅"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Meta Llama 新权重",
+        "priority": 2,
+        "why": "Llama权重发布影响开源生态"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Mistral 开源模型",
+        "priority": 2,
+        "why": "Mistral开源模型与许可变化值得关注"
+      },
+      {
+        "slot": "产品应用",
+        "query": "豆包 App 功能",
+        "priority": 2,
+        "why": "豆包App新功能反映国内消费级应用竞争"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Cursor Agent 功能",
+        "priority": 2,
+        "why": "Cursor是AI编码热门产品，Agent功能变化重要"
+      },
+      {
+        "slot": "产品应用",
+        "query": "GitHub Copilot 更新",
+        "priority": 2,
+        "why": "Copilot企业级功能与定价调整值得追踪"
+      },
+      {
+        "slot": "行业落地",
+        "query": "平安 医疗 AI",
+        "priority": 2,
+        "why": "医疗AI落地与合规案例可能出现在头部险企"
+      },
+      {
+        "slot": "行业落地",
+        "query": "蚂蚁 金融大模型",
+        "priority": 2,
+        "why": "金融大模型应用与风控落地是高价值场景"
+      },
+      {
+        "slot": "行业落地",
+        "query": "华为 制造 AI",
+        "priority": 2,
+        "why": "制造行业AI质检/生产案例是落地重点"
+      },
+      {
+        "slot": "行业落地",
+        "query": "科大讯飞 教育大模型",
+        "priority": 2,
+        "why": "教育是讯飞核心场景，模型落地值得追踪"
+      },
+      {
+        "slot": "开源工具",
+        "query": "vLLM 推理引擎",
+        "priority": 2,
+        "why": "推理引擎版本影响模型部署成本"
+      },
+      {
+        "slot": "开源工具",
+        "query": "Ollama 模型支持",
+        "priority": 2,
+        "why": "Ollama新模型支持影响本地推理用户"
+      },
+      {
+        "slot": "开源工具",
+        "query": "LangChain 新版本",
+        "priority": 2,
+        "why": "LangChain更新影响Agent开发框架生态"
+      },
+      {
+        "slot": "资本",
+        "query": "xAI funding round",
+        "priority": 2,
+        "why": "xAI资本动作与算力投入受关注"
+      },
+      {
+        "slot": "资本",
+        "query": "CoreWeave earnings",
+        "priority": 2,
+        "why": "CoreWeave财报反映AI算力需求与估值"
+      },
+      {
+        "slot": "监管法律",
+        "query": "Google antitrust AI",
+        "priority": 2,
+        "why": "谷歌反垄断与AI业务交叉可能出新裁定"
+      },
+      {
+        "slot": "监管法律",
+        "query": "China AI regulation",
+        "priority": 2,
+        "why": "国内AI监管政策与备案动态需覆盖"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "TSMC AI capacity",
+        "priority": 2,
+        "why": "台积电AI产能与先进封装是芯片瓶颈"
+      },
+      {
+        "slot": "安全事件",
+        "query": "AI 深伪 诈骗",
+        "priority": 2,
+        "why": "深伪诈骗是AI滥用高频安全事件"
+      },
+      {
+        "slot": "安全事件",
+        "query": "ChatGPT 数据泄露",
+        "priority": 2,
+        "why": "消费级AI数据泄露事件影响信任与合规"
+      },
+      {
+        "slot": "研究评测",
+        "query": "MMLU benchmark results",
+        "priority": 2,
+        "why": "MMLU结果仍是通用能力评测参考"
+      },
+      {
+        "slot": "研究评测",
+        "query": "Agent benchmark evaluation",
+        "priority": 2,
+        "why": "Agent评测基准可能披露新榜单"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "Claude 订阅 定价",
+        "priority": 2,
+        "why": "订阅定价变化影响消费者与企业采购"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "AI 公司 裁员",
+        "priority": 2,
+        "why": "组织调整反映AI行业商业化压力"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "阿里云 百炼 免费额度",
+        "priority": 2,
+        "why": "百炼免费额度与活动页可直接领取"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Gemini API 免费层",
+        "priority": 2,
+        "why": "Gemini免费层适合开发者低成本试用"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Claude 免费试用",
+        "priority": 2,
+        "why": "免费试用信息可降低读者使用门槛"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "百川智能 医疗模型",
+        "priority": 3,
+        "why": "百川医疗垂直模型可能有落地案例"
+      }
+    ],
+    "query_fallback": false,
+    "query_adjustments": [],
+    "coverage": {
+      "watch": [
+        "abot-world",
+        "Gemini 3",
+        "Claude Code",
+        "MCP 协议",
+        "Cursor Agent",
+        "DeepSeek API 定价",
+        "CoreWeave"
+      ],
+      "vocab_learned": 477,
+      "anchor_rejected": 156,
+      "deal_candidates": 73,
+      "gate_dropped": {
+        "v2ex": 20,
+        "linuxdo": 1,
+        "hackernews": 10,
+        "nodeseek": 11
+      },
+      "vocab_seeds_hit": 450,
+      "deal_candidates_pooled": 1
+    },
+    "retry_feedback": false
+  }
+}
