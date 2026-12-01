@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30 18:00",
+    "end": "2026-12-01 18:00"
+  },
+  "headline": {
+    "title": "Anthropic推迟下一代模型预训练并呼吁立法限速",
+    "summary": "Anthropic CEO Dario Amodei 在最新文章中宣布，将下一代模型的预训练推迟至少六周，从11月延至明年1月，以便提升模型权重安全与对齐质量。公司还把100多名从事强化学习、预训练和推理的技术员工转岗至对齐、安全、监控与防护项目。文章同时提出五项原则，呼吁立法为前沿AI研发设限。",
+    "type": "policy",
+    "importance": "P1",
+    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source_published_date": "2026-11-30",
+    "event_date": "2026-11-30"
+  },
+  "news": [
+    {
+      "title": "OpenAI 200亿美元融资遇阻，IPO推迟至明年上半年",
+      "summary": "据英国《金融时报》12月1日报道，OpenAI 原计划以至少1.4万亿美元估值募资300亿美元，因机构认购意愿疲弱，下调至1.25万亿美元估值、最多200亿美元。公司已延长投资者参与期限，但实际认购与目标仍有约900亿美元缺口，IPO也被推迟至2027年上半年。",
+      "type": "funding",
+      "importance": "P1",
+      "source_url": "https://www.163.com/dy/article/LD2LB5PM05198CJN.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "英伟达扩大芯片出口管制，新设合规官并强制追踪",
+      "summary": "英伟达宣布新设首席合规官和首席安全官等高管职位，并要求所有非美国 neocloud 客户使用其 Fleet Intelligence 软件追踪 GPU 活动。该软件可提供实时完整性与证明数据，帮助监管机构核实芯片位置；CEO 黄仁勋本周将出席国会听证。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "台积电冻结中国16nm以下晶圆订单",
+      "summary": "在美国技术管制下，台积电冻结中国客户16nm以下晶圆订单，三星也暂停向百度昆仑芯交付并审查 BIS 规则。百度与阿里巴巴的先进制程加速器设计被迫转向中芯国际，台积电则将先进产能转向美国AI客户。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://eastasiabrief.com/semiconductors/tsmc-freezes-sub-16nm-wafer-orders-china-under-us-1927",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "Anthropic披露Claude发现的格密码理论捷径",
+      "summary": "Anthropic 表示，一个内部 Claude 模型帮助发现了一种理论量子算法，可更高效求解两项美国后量子密码标准背后的数学问题。公司称该研究对现有加密标准没有即时威胁，但已开源相关论文并接受密码学界评估。",
+      "type": "security",
+      "importance": "P1",
+      "source_url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "欧盟AI Act水印义务12月2日生效",
+      "summary": "欧盟 AI Act 第50条规定，从12月2日起，生成式AI工具须对图片、语音等输出添加机器可读的AI标识，旧系统的四个月宽限期同时结束。违规企业最高面临1500万欧元或全球年营业额3%的罚款。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://www.technology.org/2026/12/01/eu-ai-act-article-50-watermark-deadline-december-2/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-02"
+    },
+    {
+      "title": "谷歌撤回搜索历史强制用于AI训练政策",
+      "summary": "谷歌撤回了此前允许用用户搜索历史训练AI的政策，将搜索历史记录与AI训练解耦。用户可以继续保留 Search、Maps、Shopping 等历史，同时单独选择不让人工智能模型使用这些数据；新设置将在未来数月全球推出。",
+      "type": "policy",
+      "importance": "P2",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "苹果与多家新闻出版商达成Siri AI内容合作",
+      "summary": "苹果宣布与美联社、BBC、CNN、《华盛顿邮报》等多家大型媒体及地方媒体达成合作，将其报道整合进 Siri 的“广泛世界知识”，以让语音助手提供更及时的信息。交易条款未披露，但苹果称采取了与面临版权诉讼的AI公司不同的合作路径。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "title": "Cursor正式更名Grok Build，产品线并入Grok",
+      "summary": "Grok 官方宣布 Cursor 正式更名为 Grok Build，原有 IDE、Agent 会话、云端 Agent 和第三方模型支持继续保留，Logo 也沿用。产品完成大规模重写，Agents Window 响应速度提升至原来的3倍，部分操作速度提升3至10倍。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://eu.36kr.com/zh/p/4092896745882120",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "Qwen4-Max-Preview全系端口上线",
+      "summary": "千问官方发布 Qwen4-Max-Preview，并在 Token Plan、千问 App、Qoder 等全系端口同步上线。实测显示该版本放弃刷榜路线，全面转向重度编程与 Agent 能力。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://www.163.com/dy/article/LD23CK5V051181GK.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "百度发布并开源文心Unlimited SVG",
+      "summary": "百度宣布文心 Unlimited SVG 正式发布并开源。该模型能以人类画师临摹作品的方式逐笔复刻原始图像，最终输出高度可编辑、可修改的 SVG 矢量图。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://36kr.com/newsflashes/4093360037954305?f=rss",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "火山引擎推出豆包语音合成模型Seed TTS 3.0",
+      "summary": "火山引擎推出新一代豆包语音合成模型 Seed TTS 3.0，已在即梦、剪映、LibTV、TapNow 等应用上线，API 通过火山引擎对外开放。付费单价为1.5元人民币/万计费字符，可用于有声书、播客、影视配音、智能客服等场景。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://dahecube.com/spiderdetail.html?spidid=901630?recid=7",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "小鹏称自研图灵芯片已用于全系在售车型",
+      "summary": "小鹏总裁顾宏地表示，公司当前销售的所有车辆均使用自研图灵芯片。小鹏正向包括汽车制造商和机器人公司在内的外部伙伴开放图灵芯片、AI模型和自动驾驶系统。",
+      "type": "compute",
+      "importance": "P2",
+      "source_url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "亚马逊计划2027年底起直接向外部数据中心销售Trainium芯片",
+      "summary": "亚马逊计划直接向其他公司的数据中心销售自研 Trainium AI 芯片，与英伟达、AMD 和谷歌竞争。首批对外销售预计从2027年底开始。",
+      "type": "compute",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "微软研究：主流遗忘方法在对抗提示下仍会泄露72.8%-84.3%的目标事实。",
+      "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "B站推出AI开源先锋计划，为开发者提供亿级流量与官方认证扶持。",
+      "source_url": "https://www.qbitai.com/2026/12/514127.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "英伟达称到2030年将在以色列AI站点部署超过20万颗GPU。",
+      "source_url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "瑞士Enact Intelligence获3000万美元pre-seed，研发机器人触觉。",
+      "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_published_date": "2026-11-30",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "Claude Code v2.1.333发布，/code-review支持REVIEW.md并修复冻结问题。",
+      "source_url": "https://dev.classmethod.jp/articles/20261201-cc-updates-v2-1-333/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-11-30"
+    },
+    {
+      "text": "Claude Security插件现可作为GitHub Action运行，可审查PR漏洞并阻止合并。",
+      "source_url": "https://aisafetyhot.com/zh/story/037c74b1-d8e3-48a3-b1ab-fc71022d5ae2",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "Hugging Face趋势榜首Inkling-2-Mini支持图文输入，下载量超24万。",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "同态加密Llama 3.1 8B实现每秒1.7 token推理，HN讨论181分。",
+      "source_url": "https://bel.belfortlabs.com/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    }
+  ],
+  "deals": [],
+  "_meta": {
+    "model": "deepseek-v4-flash",
+    "generated_at": "2026-12-01T17:48:50.350869+08:00",
+    "usage": {
+      "input_tokens": 43098,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 18640,
+      "output_tokens_details": {
+        "reasoning_tokens": 15507
+      },
+      "total_tokens": 61738
+    },
+    "search_results": 185,
+    "candidates": {
+      "news": 120,
+      "community": 50,
+      "project": 15
+    },
+    "queries": [
+      {
+        "slot": "国内大厂",
+        "query": "字节 豆包 产品 更新",
+        "priority": 1,
+        "why": "豆包产品迭代可能涉及用户规模和商业化。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "阿里 Qwen 模型 发布",
+        "priority": 1,
+        "why": "国内头部大厂模型发布可能带动当日主线。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "OpenAI GPT 发布",
+        "priority": 1,
+        "why": "OpenAI新模型或版本发布是最高影响力事件。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "DeepSeek 模型 发布",
+        "priority": 1,
+        "why": "DeepSeek新模型可能引发开源与价格连锁反应。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Google Gemini 更新",
+        "priority": 1,
+        "why": "Gemini更新可能伴随能力、API或产品联动。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Anthropic Claude 发布",
+        "priority": 1,
+        "why": "Claude版本迭代可能影响编码与Agent能力竞争。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Claude Code 更新",
+        "priority": 1,
+        "why": "编码Agent更新可能直接改变开发者工作流。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "ChatGPT 新功能",
+        "priority": 1,
+        "why": "ChatGPT功能更新是消费级AI产品最强信号。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "MCP 服务器 更新",
+        "priority": 1,
+        "why": "MCP生态更新可能影响Agent工具接入标准。"
+      },
+      {
+        "slot": "资本",
+        "query": "Anthropic funding round",
+        "priority": 1,
+        "why": "Anthropic融资可能影响头部模型公司估值。"
+      },
+      {
+        "slot": "资本",
+        "query": "OpenAI valuation",
+        "priority": 1,
+        "why": "OpenAI估值变化是AI资本市场的核心指标。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "EU AI Act penalty",
+        "priority": 1,
+        "why": "欧盟AI法案执法可能产生首个高影响处罚案例。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "OpenAI copyright lawsuit",
+        "priority": 1,
+        "why": "版权诉讼进展是模型训练数据合规关键。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "FTC AI investigation",
+        "priority": 1,
+        "why": "美国监管调查可能涉及大厂AI业务合规。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Nvidia Rubin launch",
+        "priority": 1,
+        "why": "英伟达新一代AI芯片发布直接影响算力供给。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "TSMC AI capacity",
+        "priority": 1,
+        "why": "台积电AI产能变化反映芯片供应链紧张度。"
+      },
+      {
+        "slot": "安全事件",
+        "query": "ChatGPT data breach",
+        "priority": 1,
+        "why": "头部AI产品数据泄露是最高优先级安全事件。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "SWE-bench record",
+        "priority": 1,
+        "why": "编码基准新纪录可能反映模型能力突破。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "Claude Pro pricing",
+        "priority": 1,
+        "why": "Claude定价变化可能引发竞品跟进。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "OpenAI subscription price",
+        "priority": 1,
+        "why": "订阅价格调整直接影响AI产品商业化策略。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "火山引擎 豆包 免费",
+        "priority": 1,
+        "why": "豆包相关免费活动是可直接落地的优惠信息。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "阿里云 百炼 免费额度",
+        "priority": 1,
+        "why": "百炼免费额度可能影响国内开发者模型试用。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "OpenAI free credits",
+        "priority": 1,
+        "why": "免费额度或赠金是读者可直接使用的福利信息。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Anthropic free trial",
+        "priority": 1,
+        "why": "Claude免费试用变化可能降低使用门槛。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Google AI Studio free",
+        "priority": 1,
+        "why": "AI Studio免费层是开发者可直接领取的资源。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "腾讯 混元 模型 发布",
+        "priority": 2,
+        "why": "腾讯混元若有版本更新会影响国内模型格局。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "百度 文心 模型 更新",
+        "priority": 2,
+        "why": "文心模型更新可能伴随API或应用变化。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "华为 盘古 合作",
+        "priority": 2,
+        "why": "华为盘古合作可能涉及政企与算力生态。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "智谱 GLM 上线",
+        "priority": 2,
+        "why": "智谱新模型或功能上线是国产模型重要候选。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "商汤 日日新 发布",
+        "priority": 2,
+        "why": "商汤模型发布可能涉及多模态与企业落地。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "月之暗面 融资",
+        "priority": 2,
+        "why": "Kimi团队资本进展可能成为当天焦点。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "MiniMax 融资",
+        "priority": 2,
+        "why": "头部创业公司融资消息可能影响估值与竞争。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Meta Llama 新版本",
+        "priority": 2,
+        "why": "Llama新版本会影响开源权重生态。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "豆包 App 上线",
+        "priority": 2,
+        "why": "豆包App新功能可能反映国内消费级AI产品趋势。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Cursor Agent 更新",
+        "priority": 2,
+        "why": "Cursor迭代是AI编程工具竞争的重要观察点。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "医疗大模型 获批",
+        "priority": 2,
+        "why": "医疗AI获批或落地是行业应用高价值信号。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "金融大模型 落地",
+        "priority": 2,
+        "why": "金融场景落地常见于大厂与创业公司合作。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "vLLM 发布",
+        "priority": 2,
+        "why": "推理引擎发布影响模型部署与成本。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "SGLang 更新",
+        "priority": 2,
+        "why": "SGLang更新可能涉及推理性能与生态兼容。"
+      },
+      {
+        "slot": "资本",
+        "query": "xAI funding",
+        "priority": 2,
+        "why": "xAI融资进展可能反映算力与模型竞赛资本需求。"
+      },
+      {
+        "slot": "资本",
+        "query": "CoreWeave IPO",
+        "priority": 2,
+        "why": "AI算力公司IPO动态可能影响基础设施板块。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "中国 AI 生成内容 标识",
+        "priority": 2,
+        "why": "生成内容标识规则影响国内AI产品合规。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "US chip export controls",
+        "priority": 2,
+        "why": "出口管制变化可能影响国内外AI算力布局。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "AI datacenter power",
+        "priority": 2,
+        "why": "数据中心电力约束是算力扩张关键变量。"
+      },
+      {
+        "slot": "安全事件",
+        "query": "prompt injection attack",
+        "priority": 2,
+        "why": "提示注入攻击可能影响Agent与企业部署安全。"
+      },
+      {
+        "slot": "安全事件",
+        "query": "AI scam case",
+        "priority": 2,
+        "why": "AI诈骗案件可能涉及新滥用手法与监管响应。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "LLM leaderboard change",
+        "priority": 2,
+        "why": "榜单变化可快速暴露新模型竞争力。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "Agent benchmark release",
+        "priority": 2,
+        "why": "Agent评测发布可能定义新一轮能力比较标准。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "Alibaba Cloud token price",
+        "priority": 2,
+        "why": "云厂商token降价是国内商业化竞争信号。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "AI company layoffs",
+        "priority": 2,
+        "why": "裁员或组织调整可能反映AI业务重心变化。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "面壁智能 开源",
+        "priority": 3,
+        "why": "创业公司开源动作可能带来新模型或工具生态。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "法律 AI 合同审查",
+        "priority": 3,
+        "why": "法律AI产品化可能带来垂直行业案例。"
+      }
+    ],
+    "query_fallback": false,
+    "query_adjustments": [],
+    "coverage": {
+      "watch": [
+        "Qwen 新模型",
+        "DeepSeek 新模型",
+        "GLM 新版本",
+        "豆包 App 新版",
+        "Claude Code Agent",
+        "MCP 服务器生态",
+        "面壁智能开源模型",
+        "阿里云百炼免费额度"
+      ],
+      "vocab_learned": 473,
+      "anchor_rejected": 196,
+      "deal_candidates": 62,
+      "gate_dropped": {
+        "feeds": 1,
+        "v2ex": 32,
+        "linuxdo": 2,
+        "hackernews": 9,
+        "nodeseek": 10
+      },
+      "vocab_seeds_hit": 360,
+      "deal_candidates_pooled": 0
+    },
+    "retry_feedback": false
+  }
+}
