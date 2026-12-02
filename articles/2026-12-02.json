@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-02",
+  "window": {
+    "start": "2026-12-01 18:00",
+    "end": "2026-12-02 18:00"
+  },
+  "headline": {
+    "title": "DeepSeek开源DeepInfer推理框架",
+    "summary": "DeepSeek开源自研推理框架DeepInfer在华为昇腾平台的生产级代码，并公布V4.1 Flash线上数据：在昇腾950DT-PC16 UBL128机型上，平均输入98.44K tokens时P50首字时延277ms，单流输出137.9 tokens/s。官方称该框架为生产级代码，可用于承接大规模用户流量。",
+    "type": "opensource",
+    "importance": "P1",
+    "source_url": "https://m.techweb.com.cn/marticle/2026-12-02/2981008.shtml",
+    "source_published_date": "2026-12-02",
+    "event_date": "2026-12-01"
+  },
+  "news": [
+    {
+      "title": "亚马逊发布首个开源权重模型Ergo",
+      "summary": "亚马逊发布其首个内部开发的开源权重模型Ergo，参数规模1.1万亿，面向长周期任务和AI代理。该模型可下载到企业自有基础设施运行，并针对亚马逊Trainium3芯片优化，在Bedrock上输出超过400 tokens/s，turbo模式可达2200 tokens/s。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "英伟达发布太空AI系统Kyber Galaxy",
+      "summary": "英伟达发布基于Vera Rubin架构的太空就绪AI系统Kyber Galaxy，计划明年随SpaceX发射入轨。公司称其计算密度与地面机架相当，占用空间约为三分之一。",
+      "type": "compute",
+      "importance": "P1",
+      "source_url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "英伟达发布Nemotron 4开源模型",
+      "summary": "英伟达发布包括Nemotron 4在内的多款开源权重模型，Nemotron 4是其面向编程和代理的最新前沿模型。CNBC称此举强化了英伟达作为开源权重模型最大企业支持者的角色。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "英伟达Vera Rubin在AWS EC2正式可用",
+      "summary": "亚马逊EC2 P7 UltraServers和实例搭载英伟达Vera Rubin平台（包括Vera Rubin NVL72系统）现已正式可用，为AWS客户提供模型训练、推理和代理AI的加速计算。双方还推进推理、数据处理、企业代理和机器人方面的软件集成。",
+      "type": "compute",
+      "importance": "P1",
+      "source_url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "OpenAI与AWS扩大合作，Cyber模型上Bedrock",
+      "summary": "OpenAI与AWS扩大合作，把OpenAI模型引入Amazon Bedrock，并为符合条件的客户提供额度和联合工程支持。AWS客户可通过Daybreak Red使用GPT-6 Cyber，通过Daybreak Blue使用GPT-6 Sol和GPT-6 Luna，Codex也可在Bedrock使用。",
+      "type": "compute",
+      "importance": "P1",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "黄仁勋国会作证否认对华芯片违规",
+      "summary": "英伟达CEO黄仁勋在国会闭门听证前发表五页证词，为向中国销售受限AI芯片的策略辩护，称限制美国供应商可能给华为受保护的本土市场。他否认违反出口管制和国家安全法律，并称不相信Alice Huang是中国间谍。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "美国众议院通过BAAJA基础设施法案",
+      "summary": "美国众议院通过《两党美国可负担与就业法案》（BAAJA），该法案将改革能源基础设施建设流程，并加快包括AI数据中心在内的电力项目审批。法案预计将由总统特朗普签署成为法律。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "破产的Character.AI拟1000万美元出售用户数据",
+      "summary": "破产的Character.AI正拍卖2100万美国账户的数据，包括对话、IP地址、位置元数据和部分账户的内部风险评分，拟以1000万美元出售给匿名买家。42州总检察长试图阻止交易，称买家无需遵守原隐私政策。",
+      "type": "security",
+      "importance": "P1",
+      "source_url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "Cerebras股价因与英伟达推理合作涨17%",
+      "summary": "Cerebras与英伟达宣布合作，通过英伟达Dynamo软件系统结合两家公司的硬件。消息公布后Cerebras股价上涨17%。",
+      "type": "compute",
+      "importance": "P1",
+      "source_url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "title": "谷歌计划将搜索转变为个人知识代理",
+      "summary": "据Business Insider看到的内部路线图，谷歌搜索负责人Liz Reid计划在2027年及以后将搜索转变为“个人知识代理”，能了解用户兴趣并代其采取行动。该计划旨在通过结合搜索引擎、聊天机器人和AI代理能力，提升搜索在学习、建议和行动方面的表现。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "title": "火山方舟上线GLM-5.4 API",
+      "summary": "火山引擎宣布火山方舟正式上线GLM-5.4 API，提供高速稳定的“满血版”Token服务。GLM-5.4是智谱首款采用Loop Transformer架构的旗舰模型，新增视觉理解能力，并全面提升泛Coding性能，将编程拓展到视频制作、游戏开发、3D建模和机械设计。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://stcn.com/article/detail/4363087.html",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "title": "Codex可在云端控制浏览器和桌面",
+      "summary": "OpenAI的编程代理Codex现在可以在Codex Cloud内部控制浏览器和桌面，从而自主构建和测试Web应用。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "英伟达发布Model Risk Bench，联合微软提供模型风险评测与缓解工具。",
+      "source_url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "英伟达发布开源工具包GeoNeMo，用于构建卫星与地面地理空间智能体。",
+      "source_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source_published_date": "2026-12-01",
+      "event_date": "2026-12-01"
+    },
+    {
+      "text": "Claude Code新版将1M上下文模型自动压缩阈值提至近40万token。",
+      "source_url": "https://www.ai345.info/ai-news/ai-news-local-3f9b75a0-7880-3678-84e2-a42114eea91d",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "text": "GitHub暂停Copilot Pro/Pro+等个人新用户注册并收紧限制。",
+      "source_url": "https://pgninja.com/news/2026-12-02-github-blog-copilot-individual-plans",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "text": "OmAI联汇完成新一轮融资，将加速端侧原生多模态基础模型落地。",
+      "source_url": "https://www.qbitai.com/2026/12/514400.html",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "text": "Meta AI设备Muse Charm开售，售价299美元，捆绑Verizon 5G套餐。",
+      "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-01"
+    }
+  ],
+  "deals": [],
+  "_meta": {
+    "model": "deepseek-v4-flash",
+    "generated_at": "2026-12-02T17:49:32.090841+08:00",
+    "usage": {
+      "input_tokens": 43290,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 24781,
+      "output_tokens_details": {
+        "reasoning_tokens": 22094
+      },
+      "total_tokens": 68071
+    },
+    "search_results": 187,
+    "candidates": {
+      "news": 120,
+      "community": 50,
+      "project": 17
+    },
+    "queries": [
+      {
+        "slot": "国内大厂",
+        "query": "字节 豆包 2.0 发布",
+        "priority": 1,
+        "why": "字节豆包版本升级可能影响国内应用与价格"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "阿里 Qwen 3.5 发布",
+        "priority": 1,
+        "why": "阿里头部模型迭代可能带动 API 与开源生态更新"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "DeepSeek V4 发布",
+        "priority": 1,
+        "why": "DeepSeek 新版本可能引发开源与 API 降价"
+      },
+      {
+        "slot": "模型发布",
+        "query": "OpenAI GPT-5.5 发布",
+        "priority": 1,
+        "why": "OpenAI 旗舰模型发布是全球最高优先级事件"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Google Gemini 3.5 发布",
+        "priority": 1,
+        "why": "Gemini 版本迭代可能同步 API 与产品"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Anthropic Claude Opus 4.5",
+        "priority": 1,
+        "why": "Anthropic 旗舰模型更新影响编码与 Agent"
+      },
+      {
+        "slot": "产品应用",
+        "query": "ChatGPT Agent 功能 更新",
+        "priority": 1,
+        "why": "ChatGPT Agent 更新可能改变消费级自动化"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Sora 2 API 开放",
+        "priority": 1,
+        "why": "Sora API 开放可能带来视频生成商业化"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Claude Code 新功能",
+        "priority": 1,
+        "why": "Claude Code 功能更新影响开发者工具竞争"
+      },
+      {
+        "slot": "开源工具",
+        "query": "MCP Registry 发布",
+        "priority": 1,
+        "why": "MCP Registry 可能成为 Agent 工具生态新入口"
+      },
+      {
+        "slot": "资本",
+        "query": "OpenAI 股权 出售",
+        "priority": 1,
+        "why": "OpenAI 股权交易涉及估值与治理"
+      },
+      {
+        "slot": "资本",
+        "query": "Anthropic 融资 估值",
+        "priority": 1,
+        "why": "Anthropic 融资估值反映头部模型资本热度"
+      },
+      {
+        "slot": "监管法律",
+        "query": "EU AI Act 执法",
+        "priority": 1,
+        "why": "EU AI Act 执法进入实操影响合规"
+      },
+      {
+        "slot": "监管法律",
+        "query": "NYT OpenAI 版权",
+        "priority": 1,
+        "why": "NYT 诉 OpenAI 版权案可能有关键进展"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Nvidia Rubin 发布",
+        "priority": 1,
+        "why": "Rubin 发布决定下一代 AI 算力节奏"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Blackwell Ultra 出货",
+        "priority": 1,
+        "why": "Blackwell Ultra 出货影响云厂商供给"
+      },
+      {
+        "slot": "安全事件",
+        "query": "ChatGPT 提示注入 漏洞",
+        "priority": 1,
+        "why": "提示注入漏洞关系 Agent 安全"
+      },
+      {
+        "slot": "研究评测",
+        "query": "ARC-AGI 新纪录",
+        "priority": 1,
+        "why": "ARC-AGI 新纪录是通用能力重要信号"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "OpenAI 订阅 定价",
+        "priority": 1,
+        "why": "OpenAI 定价调整影响 API 与订阅收入"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Gemini API 免费额度",
+        "priority": 1,
+        "why": "Gemini API 免费额度可直接降低开发成本"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "GitHub Copilot 免费版",
+        "priority": 1,
+        "why": "GitHub Copilot 免费版是开发者可领福利"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "华为 盘古 模型 合作",
+        "priority": 2,
+        "why": "华为盘古合作可能落在政企与行业模型"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "腾讯 混元 大模型 更新",
+        "priority": 2,
+        "why": "腾讯混元更新常伴随云与产品集成"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "智谱 GLM 新模型",
+        "priority": 2,
+        "why": "智谱 GLM 迭代是国产开源模型重要变量"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "百度 文心 5.0 发布",
+        "priority": 2,
+        "why": "百度文心新版本可能影响搜索与云业务"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "阶跃星辰 模型 发布",
+        "priority": 2,
+        "why": "阶跃星辰新模型常面向多模态与终端"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "MiniMax 模型 发布",
+        "priority": 2,
+        "why": "MiniMax 新模型可能覆盖文本、语音与视频"
+      },
+      {
+        "slot": "模型发布",
+        "query": "xAI Grok 5 发布",
+        "priority": 2,
+        "why": "Grok 新版本可能伴随 X 平台集成"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Meta Llama 4 发布",
+        "priority": 2,
+        "why": "Llama 新版本影响开源权重生态"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Gemini CLI 更新",
+        "priority": 2,
+        "why": "Gemini CLI 更新可能涉及免费额度与 Agent"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Cursor Composer 更新",
+        "priority": 2,
+        "why": "Cursor 更新是 AI 编程工具风向标"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Microsoft Copilot 新功能",
+        "priority": 2,
+        "why": "Copilot 更新覆盖办公与编程高频入口"
+      },
+      {
+        "slot": "产品应用",
+        "query": "腾讯元宝 新功能",
+        "priority": 2,
+        "why": "腾讯元宝功能更新反映国内 C 端助手竞争"
+      },
+      {
+        "slot": "行业落地",
+        "query": "FDA AI 医疗 设备 批准",
+        "priority": 2,
+        "why": "医疗 AI 获批是行业落地强信号"
+      },
+      {
+        "slot": "行业落地",
+        "query": "银行 AI 风控 模型",
+        "priority": 2,
+        "why": "银行风控模型体现金融 AI 采购需求"
+      },
+      {
+        "slot": "开源工具",
+        "query": "vLLM 新版本 发布",
+        "priority": 2,
+        "why": "vLLM 版本更新影响推理性能与部署成本"
+      },
+      {
+        "slot": "开源工具",
+        "query": "SGLang 推理 更新",
+        "priority": 2,
+        "why": "SGLang 更新影响高吞吐推理引擎选型"
+      },
+      {
+        "slot": "资本",
+        "query": "xAI 融资 估值",
+        "priority": 2,
+        "why": "xAI 融资估值是头部 AI 资本风向"
+      },
+      {
+        "slot": "监管法律",
+        "query": "中国 AI 标识 办法",
+        "priority": 2,
+        "why": "中国 AI 标识办法影响生成内容合规"
+      },
+      {
+        "slot": "监管法律",
+        "query": "FTC AI 调查",
+        "priority": 2,
+        "why": "FTC 调查涉及 AI 竞争与消费者保护"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "AMD MI400 发布",
+        "priority": 2,
+        "why": "AMD MI400 发布影响英伟达替代竞争"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "HBM4 供应 进展",
+        "priority": 2,
+        "why": "HBM4 供应进展决定芯片产能瓶颈"
+      },
+      {
+        "slot": "安全事件",
+        "query": "AI 语音 诈骗 案件",
+        "priority": 2,
+        "why": "AI 语音诈骗案件反映滥用风险"
+      },
+      {
+        "slot": "安全事件",
+        "query": "Claude 越狱 漏洞",
+        "priority": 2,
+        "why": "Claude 越狱漏洞影响模型防护评估"
+      },
+      {
+        "slot": "研究评测",
+        "query": "SWE-bench 榜单 更新",
+        "priority": 2,
+        "why": "SWE-bench 更新影响编码模型排名"
+      },
+      {
+        "slot": "研究评测",
+        "query": "LMArena 排名 变化",
+        "priority": 2,
+        "why": "LMArena 排名变化反映用户偏好"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "Anthropic 裁员 招聘",
+        "priority": 2,
+        "why": "Anthropic 人员变动反映组织与商业化"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "Google AI 订阅 调整",
+        "priority": 2,
+        "why": "Google AI 订阅调整影响消费者付费"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "DeepSeek API 错峰 优惠",
+        "priority": 2,
+        "why": "DeepSeek 错峰优惠可能降低 API 成本"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Cursor 学生 优惠",
+        "priority": 2,
+        "why": "Cursor 学生优惠可执行且面向开发者"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Qwen API 免费额度",
+        "priority": 2,
+        "why": "Qwen API 免费额度影响国内开发者选型"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "百川智能 模型 更新",
+        "priority": 3,
+        "why": "百川智能模型更新可能聚焦医疗与行业"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Mistral 新模型 发布",
+        "priority": 3,
+        "why": "Mistral 新模型涉及欧洲开源与主权 AI"
+      },
+      {
+        "slot": "行业落地",
+        "query": "律所 AI 合同 审查",
+        "priority": 3,
+        "why": "律所合同审查是法律 AI 可执行场景"
+      },
+      {
+        "slot": "行业落地",
+        "query": "制造 AI 质检 部署",
+        "priority": 3,
+        "why": "制造质检部署反映工业 AI 落地进度"
+      },
+      {
+        "slot": "开源工具",
+        "query": "Ollama 新模型 支持",
+        "priority": 3,
+        "why": "Ollama 支持新模型影响本地部署体验"
+      },
+      {
+        "slot": "资本",
+        "query": "Mistral AI 融资",
+        "priority": 3,
+        "why": "Mistral 融资关系欧洲 AI 主权与扩张"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "TSMC CoWoS 产能",
+        "priority": 3,
+        "why": "CoWoS 产能决定高端 GPU 交付"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "AI 数据中心 电力",
+        "priority": 3,
+        "why": "数据中心电力约束影响算力扩张"
+      },
+      {
+        "slot": "安全事件",
+        "query": "大模型 数据 泄露",
+        "priority": 3,
+        "why": "大模型数据泄露涉及训练与用户数据"
+      }
+    ],
+    "query_fallback": false,
+    "query_adjustments": [],
+    "coverage": {
+      "watch": [
+        "Gemini 3.5",
+        "Claude Opus 4.5",
+        "DeepSeek V4",
+        "Qwen 3.5",
+        "豆包 2.0",
+        "Sora 2 API",
+        "MCP Registry",
+        "GitHub Copilot 免费版",
+        "DeepSeek API 错峰优惠",
+        "Nvidia Rubin"
+      ],
+      "vocab_learned": 505,
+      "anchor_rejected": 132,
+      "deal_candidates": 85,
+      "gate_dropped": {
+        "feeds": 2,
+        "v2ex": 28,
+        "hackernews": 15,
+        "nodeseek": 12
+      },
+      "vocab_seeds_hit": 377,
+      "deal_candidates_pooled": 8
+    },
+    "retry_feedback": false
+  }
+}
