@@ -3,25 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报每日整理值得关注的模型、产品与产业进展。">
   <meta property="og:title" content="AI 日报 · 2026年12月2日">
   <meta property="og:type" content="article">
   <title>AI 日报 · 2026年12月2日</title>
+  <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
-  <link rel="stylesheet" href="css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#daily-content">跳至今日内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link is-current" href="index.html" aria-current="page">今日版</a>
+      <a class="utility-link" href="archive.html">历史归档</a>
+      <a class="utility-link" href="deals.html">优惠速递</a>
+      <a class="utility-link" href="about.html">关于日报</a>
+    </nav>
   </div>
   <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
     <a class="masthead-title" href="index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
@@ -32,7 +38,7 @@
         <p id="displayDate">2026年12月2日</p>
         <p class="edition-issue">第 73 期 · 19 条</p>
       </div>
-      <span>每日 18:00 更新</span>
+      <span class="edition-schedule">每日 18:00 更新</span>
     </div>
   </div>
 </header>
@@ -47,7 +53,10 @@
   </div>
 </section>
   <aside class="deals-ticker" aria-labelledby="deals-title">
-  <h2 id="deals-title">免费与优惠</h2>
+  <div class="deals-ticker-head">
+    <h2 id="deals-title">免费与优惠</h2>
+    <a class="deals-more" href="deals.html">更多优惠 →</a>
+  </div>
   <ul class="deals-ticker-list">
 <li class="deal-item">
   <a href="https://oceantoken.ai/zh/qwen-api" target="_blank" rel="noopener noreferrer">
@@ -68,7 +77,6 @@
   </a>
 </li>
   </ul>
-  <a class="deals-more" href="deals.html">更多优惠 →</a>
 </aside>
 </div>
 <section class="edition-band" id="band-models" aria-labelledby="band-models-title">
@@ -187,7 +195,7 @@
   </article>
 </main>
 <section class="history-section page-shell">
-  <div class="section-heading"><div class="section-title-block"><h2>历史日报</h2></div><p><a href="archive.html">全部期数</a></p></div>
+  <div class="section-heading"><div class="section-title-block"><h2>历史日报</h2></div><p><a href="archive.html">全部期数 →</a></p></div>
   <ul class="history-list"><li><a class="hist-date" href="articles/2026-12-01.html">2026-12-01</a><a class="hist-title" href="articles/2026-12-01.html">Anthropic推迟下一代模型预训练并呼吁立法限速</a></li>
 <li><a class="hist-date" href="articles/2026-11-30.html">2026-11-30</a><a class="hist-title" href="articles/2026-11-30.html">美国收紧海外数据中心芯片通道，中国AI模型发布承压</a></li>
 <li><a class="hist-date" href="articles/2026-11-29.html">2026-11-29</a><a class="hist-title" href="articles/2026-11-29.html">英伟达暂停东南亚AI服务器交付</a></li>
@@ -195,6 +203,13 @@
 <li><a class="hist-date" href="articles/2026-11-27.html">2026-11-27</a><a class="hist-title" href="articles/2026-11-27.html">SpaceX获440亿美元融资采购英伟达芯片</a></li>
 <li><a class="hist-date" href="articles/2026-11-26.html">2026-11-26</a><a class="hist-title" href="articles/2026-11-26.html">FCC批准SpaceX部署百万颗AI数据中心卫星</a></li></ul>
 </section>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="archive.html">历史归档</a>
+      <a href="deals.html">优惠速递</a>
+      <a href="about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>

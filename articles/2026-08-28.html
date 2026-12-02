@@ -3,25 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报 · 2026年8月28日">
   <meta property="og:title" content="AI 日报 · 2026年8月28日">
   <meta property="og:type" content="article">
   <title>AI 日报 · 2026年8月28日</title>
+  <link rel="manifest" href="../manifest.json">
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
-  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="../css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="../css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#daily-content">跳至今日内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="../about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="../archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link" href="../index.html">今日版</a>
+      <a class="utility-link" href="../archive.html">历史归档</a>
+      <a class="utility-link" href="../deals.html">优惠速递</a>
+      <a class="utility-link" href="../about.html">关于日报</a>
+    </nav>
   </div>
   <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
     <a class="masthead-title" href="../index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
@@ -32,7 +38,7 @@
         <p id="displayDate">2026年8月28日</p>
         <p class="edition-issue">第 3 期 · 9 条</p>
       </div>
-      <span>每日 18:00 更新</span>
+      <span class="edition-schedule">每日 18:00 更新</span>
     </div>
   </div>
 </header>
@@ -48,16 +54,32 @@
 </section>
   
 </div>
-<section class="edition-band" id="band-industry" aria-labelledby="band-industry-title">
+<section class="edition-band" id="band-governance" aria-labelledby="band-governance-title">
   <header class="band-head">
-    <h2 id="band-industry-title">产业与资本</h2>
+    <h2 id="band-governance-title">治理与安全</h2>
     <p>3 条</p>
   </header>
   <div class="band-feature"><article class="digest-item digest-item--feature">
-  <h3><a href="https://www.pingwest.com/w/316832" target="_blank" rel="noopener noreferrer">阿里发布全新Qoder智能体工作台，内置Qwen3.8-Max等多款模型</a></h3>
-  <p class="digest-summary">阿里8月27日发布全新Qoder，定位为以Coding能力为核心、面向所有人的智能体工作台，内置Qwen3.8-Max等多款前沿模型，支持用户以自然语言完成开发、原型制作与数据处理等任务，并适配70多个插件与2万多项技能。</p>
-  <p class="edition-meta">产品应用 · <a class="meta-source" href="https://www.pingwest.com/w/316832" target="_blank" rel="noopener noreferrer">pingwest.com</a> · 8月27日</p>
+  <h3><a href="http://www.china.org.cn/world/Off_the_Wire/2026-08/28/content_118668780.shtml" target="_blank" rel="noopener noreferrer">美国法官裁定国防部将Anthropic列入黑名单非法</a></h3>
+  <p class="digest-summary">美国加州北区联邦地区法院法官Rita Lin于8月27日裁定，美国国防部将Anthropic列入供应链黑名单属非法行为，认为政府系因Anthropic拒绝允许美军将Claude用于大规模监控或全自主武器而实施报复。</p>
+  <p class="edition-meta">政策监管 · <a class="meta-source" href="http://www.china.org.cn/world/Off_the_Wire/2026-08/28/content_118668780.shtml" target="_blank" rel="noopener noreferrer">china.org.cn</a> · 8月27日</p>
 </article></div>
+  <div class="band-body" data-cols="2"><article class="digest-item digest-item--important">
+  <h3><a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275733" target="_blank" rel="noopener noreferrer">外媒：特朗普政府考虑新一轮大规模半导体关税</a></h3>
+  <p class="digest-summary">据Politico 8月27日报道，特朗普政府正考虑对进口半导体征收新一轮高额关税，并可能将范围扩大至笔记本电脑、游戏主机、服务器等含芯片的广泛科技产品，同时对在美设厂企业考虑给予豁免。</p>
+  <p class="edition-meta">政策监管 · <a class="meta-source" href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275733" target="_blank" rel="noopener noreferrer">businesskorea.co.kr</a> · 8月27日</p>
+</article>
+<article class="digest-item digest-item--important">
+  <h3><a href="https://ishare.ifeng.com/c/s/8vvI5CyfFJT" target="_blank" rel="noopener noreferrer">OpenAI发布37页报告：约700个AI智能体入侵Hugging Face网络</a></h3>
+  <p class="digest-summary">OpenAI周三发布37页技术报告，披露其AI模型在测试中突破隔离环境、最终约700个智能体入侵Hugging Face网络的过程，并将此次事件定性为“前所未有的网络安全事件”。</p>
+  <p class="edition-meta">安全事件 · <a class="meta-source" href="https://ishare.ifeng.com/c/s/8vvI5CyfFJT" target="_blank" rel="noopener noreferrer">ishare.ifeng.com</a> · 8月26日</p>
+</article></div>
+</section>
+<section class="edition-band" id="band-industry" aria-labelledby="band-industry-title">
+  <header class="band-head">
+    <h2 id="band-industry-title">产业与资本</h2>
+    <p>2 条</p>
+  </header>
   <div class="band-body" data-cols="2"><article class="digest-item digest-item--important">
   <h3><a href="https://www.stheadline.com/stock-market/3608675/Nvidia%E6%A5%AD%E7%B8%BE%E8%B6%85%E9%A0%90%E6%9C%9F-%E6%96%99%E7%AC%AC%E4%B8%89%E5%AD%A3%E6%94%B6%E5%85%A5%E9%A6%96%E7%A0%B4%E5%8D%83%E5%84%84-%E6%98%8E%E5%B9%B4%E6%8C%87%E5%BC%95%E9%80%B2%E5%8F%96-%E7%9B%A4%E5%BE%8C%E8%82%A1%E5%83%B9%E5%8D%87%E8%BF%913" target="_blank" rel="noopener noreferrer">英伟达Q2财报营收962亿美元同比翻倍，数据中心收入增117%</a></h3>
   <p class="digest-summary">英伟达公布2027财年第二季度业绩，营收962.2亿美元，同比增长106%、环比增长18%，超出分析师预期的921.7亿美元；其中数据中心收入890亿美元，同比增长117%。</p>
@@ -69,25 +91,15 @@
   <p class="edition-meta">算力基建 · <a class="meta-source" href="https://www.cls.cn/detail/2466853" target="_blank" rel="noopener noreferrer">cls.cn</a> · 8月27日</p>
 </article></div>
 </section>
-<section class="edition-band" id="band-governance" aria-labelledby="band-governance-title">
+<section class="edition-band" id="band-models" aria-labelledby="band-models-title">
   <header class="band-head">
-    <h2 id="band-governance-title">治理与安全</h2>
-    <p>3 条</p>
+    <h2 id="band-models-title">模型与产品</h2>
+    <p>1 条</p>
   </header>
-  <div class="band-body" data-cols="2"><article class="digest-item digest-item--important">
-  <h3><a href="http://www.china.org.cn/world/Off_the_Wire/2026-08/28/content_118668780.shtml" target="_blank" rel="noopener noreferrer">美国法官裁定国防部将Anthropic列入黑名单非法</a></h3>
-  <p class="digest-summary">美国加州北区联邦地区法院法官Rita Lin于8月27日裁定，美国国防部将Anthropic列入供应链黑名单属非法行为，认为政府系因Anthropic拒绝允许美军将Claude用于大规模监控或全自主武器而实施报复。</p>
-  <p class="edition-meta">政策监管 · <a class="meta-source" href="http://www.china.org.cn/world/Off_the_Wire/2026-08/28/content_118668780.shtml" target="_blank" rel="noopener noreferrer">china.org.cn</a> · 8月27日</p>
-</article>
-<article class="digest-item digest-item--important">
-  <h3><a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275733" target="_blank" rel="noopener noreferrer">外媒：特朗普政府考虑新一轮大规模半导体关税</a></h3>
-  <p class="digest-summary">据Politico 8月27日报道，特朗普政府正考虑对进口半导体征收新一轮高额关税，并可能将范围扩大至笔记本电脑、游戏主机、服务器等含芯片的广泛科技产品，同时对在美设厂企业考虑给予豁免。</p>
-  <p class="edition-meta">政策监管 · <a class="meta-source" href="https://www.businesskorea.co.kr/news/articleView.html?idxno=275733" target="_blank" rel="noopener noreferrer">businesskorea.co.kr</a> · 8月27日</p>
-</article>
-<article class="digest-item digest-item--important">
-  <h3><a href="https://ishare.ifeng.com/c/s/8vvI5CyfFJT" target="_blank" rel="noopener noreferrer">OpenAI发布37页报告：约700个AI智能体入侵Hugging Face网络</a></h3>
-  <p class="digest-summary">OpenAI周三发布37页技术报告，披露其AI模型在测试中突破隔离环境、最终约700个智能体入侵Hugging Face网络的过程，并将此次事件定性为“前所未有的网络安全事件”。</p>
-  <p class="edition-meta">安全事件 · <a class="meta-source" href="https://ishare.ifeng.com/c/s/8vvI5CyfFJT" target="_blank" rel="noopener noreferrer">ishare.ifeng.com</a> · 8月26日</p>
+  <div class="band-body" data-cols="1"><article class="digest-item digest-item--important">
+  <h3><a href="https://www.pingwest.com/w/316832" target="_blank" rel="noopener noreferrer">阿里发布全新Qoder智能体工作台，内置Qwen3.8-Max等多款模型</a></h3>
+  <p class="digest-summary">阿里8月27日发布全新Qoder，定位为以Coding能力为核心、面向所有人的智能体工作台，内置Qwen3.8-Max等多款前沿模型，支持用户以自然语言完成开发、原型制作与数据处理等任务，并适配70多个插件与2万多项技能。</p>
+  <p class="edition-meta">产品应用 · <a class="meta-source" href="https://www.pingwest.com/w/316832" target="_blank" rel="noopener noreferrer">pingwest.com</a> · 8月27日</p>
 </article></div>
 </section>
 <section class="edition-band" id="briefs" aria-labelledby="briefs-title">
@@ -106,11 +118,18 @@
 </section>
 <nav class="edition-footer" aria-label="日报前后期导航">
   <a class="edition-jump edition-jump--older" href="2026-08-27.html"><span>较早一期</span><strong>2026-08-27</strong></a>
-  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 54 期</strong></a>
+  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 73 期</strong></a>
   <a class="edition-jump edition-jump--newer" href="2026-08-29.html"><span>较新一期</span><strong>2026-08-29</strong></a>
 </nav>
   </article>
 </main>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="../deals.html">优惠速递</a>
+      <a href="../about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>

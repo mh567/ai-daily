@@ -3,25 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报 · 2026年11月5日">
   <meta property="og:title" content="AI 日报 · 2026年11月5日">
   <meta property="og:type" content="article">
   <title>AI 日报 · 2026年11月5日</title>
+  <link rel="manifest" href="../manifest.json">
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
-  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="../css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="../css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#daily-content">跳至今日内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="../about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="../archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link" href="../index.html">今日版</a>
+      <a class="utility-link" href="../archive.html">历史归档</a>
+      <a class="utility-link" href="../deals.html">优惠速递</a>
+      <a class="utility-link" href="../about.html">关于日报</a>
+    </nav>
   </div>
   <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
     <a class="masthead-title" href="../index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
@@ -32,7 +38,7 @@
         <p id="displayDate">2026年11月5日</p>
         <p class="edition-issue">第 46 期 · 18 条</p>
       </div>
-      <span>每日 18:00 更新</span>
+      <span class="edition-schedule">每日 18:00 更新</span>
     </div>
   </div>
 </header>
@@ -97,7 +103,7 @@
 <section class="edition-band" id="band-industry" aria-labelledby="band-industry-title">
   <header class="band-head">
     <h2 id="band-industry-title">产业与资本</h2>
-    <p>4 条</p>
+    <p>3 条</p>
   </header>
   <div class="band-body" data-cols="2"><article class="digest-item digest-item--important">
   <h3><a href="https://openai.com/index/openai-to-acquire-pierre" target="_blank" rel="noopener noreferrer">OpenAI收购开发者工具公司Pierre</a></h3>
@@ -108,11 +114,6 @@
   <h3><a href="https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/" target="_blank" rel="noopener noreferrer">Meta收购AI编程初创公司Conductor</a></h3>
   <p class="digest-summary">Meta确认收购Conductor，这家公司允许工程师部署多个智能体在并行工作区处理项目。Conductor成立于2024年，去年夏天才推出核心产品，交易细节未披露。</p>
   <p class="edition-meta">融资并购 · <a class="meta-source" href="https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/" target="_blank" rel="noopener noreferrer">techcrunch.com</a> · 11月4日</p>
-</article>
-<article class="digest-item digest-item--important">
-  <h3><a href="https://www.cnbc.com/2026/11/03/google-responds-to-outrage-over-removing-search-in-schools-that-ban-ai.html" target="_blank" rel="noopener noreferrer">Google回应校园AI争议：搜索可重新开启</a></h3>
-  <p class="digest-summary">在政界人士批评Google以关闭搜索迫使学校接受AI后，Google表示学校可以重新开启搜索，但会启用带AI Overviews的版本。此前该计划引发了关于垄断与教育场景AI使用的争议。</p>
-  <p class="edition-meta">政策监管 · <a class="meta-source" href="https://www.cnbc.com/2026/11/03/google-responds-to-outrage-over-removing-search-in-schools-that-ban-ai.html" target="_blank" rel="noopener noreferrer">cnbc.com</a> · 11月4日</p>
 </article>
 <article class="digest-item digest-item--more">
   <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers" target="_blank" rel="noopener noreferrer">高通加码数据中心，预计2029年收入150亿美元</a></h3>
@@ -136,6 +137,17 @@
   <p class="edition-meta">开源生态 · <a class="meta-source" href="https://www.infoq.cn/article/80iUxvCNB59aOgyXB7LN?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener noreferrer">infoq.cn</a> · 11月5日</p>
 </article></div>
 </section>
+<section class="edition-band" id="band-governance" aria-labelledby="band-governance-title">
+  <header class="band-head">
+    <h2 id="band-governance-title">治理与安全</h2>
+    <p>1 条</p>
+  </header>
+  <div class="band-body" data-cols="1"><article class="digest-item digest-item--important">
+  <h3><a href="https://www.cnbc.com/2026/11/03/google-responds-to-outrage-over-removing-search-in-schools-that-ban-ai.html" target="_blank" rel="noopener noreferrer">Google回应校园AI争议：搜索可重新开启</a></h3>
+  <p class="digest-summary">在政界人士批评Google以关闭搜索迫使学校接受AI后，Google表示学校可以重新开启搜索，但会启用带AI Overviews的版本。此前该计划引发了关于垄断与教育场景AI使用的争议。</p>
+  <p class="edition-meta">政策监管 · <a class="meta-source" href="https://www.cnbc.com/2026/11/03/google-responds-to-outrage-over-removing-search-in-schools-that-ban-ai.html" target="_blank" rel="noopener noreferrer">cnbc.com</a> · 11月4日</p>
+</article></div>
+</section>
 <section class="edition-band" id="briefs" aria-labelledby="briefs-title">
   <header class="band-head">
     <h2 id="briefs-title">今日简讯</h2>
@@ -156,11 +168,18 @@
 </section>
 <nav class="edition-footer" aria-label="日报前后期导航">
   <a class="edition-jump edition-jump--older" href="2026-11-04.html"><span>较早一期</span><strong>2026-11-04</strong></a>
-  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 54 期</strong></a>
+  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 73 期</strong></a>
   <a class="edition-jump edition-jump--newer" href="2026-11-06.html"><span>较新一期</span><strong>2026-11-06</strong></a>
 </nav>
   </article>
 </main>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="../deals.html">优惠速递</a>
+      <a href="../about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>

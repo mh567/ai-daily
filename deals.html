@@ -3,42 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报收录的大模型免费与优惠资讯">
   <meta property="og:title" content="优惠速递 · AI 日报">
   <meta property="og:type" content="article">
   <title>优惠速递 · AI 日报</title>
+  <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
-  <link rel="stylesheet" href="css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#main-content">跳至页面内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link" href="index.html">今日版</a>
+      <a class="utility-link" href="archive.html">历史归档</a>
+      <a class="utility-link is-current" href="deals.html" aria-current="page">优惠速递</a>
+      <a class="utility-link" href="about.html">关于日报</a>
+    </nav>
   </div>
-  <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
+  <div class="compact-masthead page-shell">
     <a class="masthead-title" href="index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
-  <div class="edition-bar">
-    <div class="page-shell edition-inner">
-      <div class="edition-date">
-        <span class="edition-status" aria-hidden="true"></span>
-        <p id="displayDate">优惠速递</p>
-        
-      </div>
-      <span>每日 18:00 更新</span>
-    </div>
-  </div>
 </header>
-<main class="page-shell paper-main">
-  <h1 class="archive-title">优惠速递</h1>
-  <p class="archive-count">共 9 条 · 按发布时间倒序</p>
+<main id="main-content" class="page-shell paper-main" tabindex="-1">
+  <header class="archive-header">
+    <h1 class="archive-title">优惠速递</h1>
+    <p class="archive-count">共 9 条 · 按发布时间倒序</p>
+  </header>
   <section class="archive-month"><h2>2026-11</h2><ul class="deal-archive-list"><li class="deal-archive-item">
   <span class="deal-archive-date">11月14日</span>
   <div class="deal-archive-body">
@@ -112,6 +110,13 @@
   </div>
 </li></ul></section>
 </main>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="archive.html">历史归档</a>
+      <a href="deals.html">优惠速递</a>
+      <a href="about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>

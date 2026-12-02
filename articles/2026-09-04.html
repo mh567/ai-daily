@@ -3,25 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报 · 2026年9月4日">
   <meta property="og:title" content="AI 日报 · 2026年9月4日">
   <meta property="og:type" content="article">
   <title>AI 日报 · 2026年9月4日</title>
+  <link rel="manifest" href="../manifest.json">
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
-  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="../css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="../css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#daily-content">跳至今日内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="../about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="../archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link" href="../index.html">今日版</a>
+      <a class="utility-link" href="../archive.html">历史归档</a>
+      <a class="utility-link" href="../deals.html">优惠速递</a>
+      <a class="utility-link" href="../about.html">关于日报</a>
+    </nav>
   </div>
   <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
     <a class="masthead-title" href="../index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
@@ -32,7 +38,7 @@
         <p id="displayDate">2026年9月4日</p>
         <p class="edition-issue">第 10 期 · 8 条</p>
       </div>
-      <span>每日 18:00 更新</span>
+      <span class="edition-schedule">每日 18:00 更新</span>
     </div>
   </div>
 </header>
@@ -40,7 +46,7 @@
   <article id="newspaper">
     <div class="edition-front">
   <section class="edition-lead">
-  <h1 id="leadTitle" class="lead-title--l"><a href="https://www.163.com/dy/article/L5VRI34D0514R9OJ.html" target="_blank" rel="noopener noreferrer">OpenAI发布旗舰模型GPT-6 Astra，宣称开启AGI时代</a></h1>
+  <h1 id="leadTitle" class="lead-title--l"><a href="https://www.163.com/dy/article/L5VRI34D0514R9OJ.html" target="_blank" rel="noopener noreferrer">OpenAI发布旗舰模型<span class="tech-term">GPT-6</span> Astra，宣称开启AGI时代</a></h1>
   <div class="lead-footer">
     <p class="lead-dek">当地时间9月3日（北京时间9月4日凌晨），OpenAI正式发布新一代旗舰基座模型GPT-6 Astra，官方称其实现“代际跃迁”，在软件工程、计算机操作、科学研究及网络安全等领域达到领先水平。该模型使用超过10万块GPU在得州Stargate基地完成训练，通过Daybreak项目向可信企业用户先行开放，OpenAI总裁布罗克曼称其为迈向AGI的关键里程碑。</p>
     <div class="lead-meta"><p class="edition-meta">模型发布 · <a class="meta-source" href="https://www.163.com/dy/article/L5VRI34D0514R9OJ.html" target="_blank" rel="noopener noreferrer">163.com</a> · 9月4日</p></div>
@@ -108,11 +114,18 @@
 </section>
 <nav class="edition-footer" aria-label="日报前后期导航">
   <a class="edition-jump edition-jump--older" href="2026-09-03.html"><span>较早一期</span><strong>2026-09-03</strong></a>
-  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 54 期</strong></a>
+  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 73 期</strong></a>
   <a class="edition-jump edition-jump--newer" href="2026-09-05.html"><span>较新一期</span><strong>2026-09-05</strong></a>
 </nav>
   </article>
 </main>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="../deals.html">优惠速递</a>
+      <a href="../about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>

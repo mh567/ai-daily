@@ -3,25 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3eee3">
   <meta name="theme-color" content="#191713" media="(prefers-color-scheme: dark)">
   <meta name="description" content="AI 日报 · 2026年11月25日">
   <meta property="og:title" content="AI 日报 · 2026年11月25日">
   <meta property="og:type" content="article">
   <title>AI 日报 · 2026年11月25日</title>
+  <link rel="manifest" href="../manifest.json">
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
-  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=8">
-  <link rel="stylesheet" href="../css/v2-newspaper.css?v=8">
+  <link rel="stylesheet" href="../css/newspaper-prototype.css?v=9">
+  <link rel="stylesheet" href="../css/v2-newspaper.css?v=9">
 </head>
 <body>
+<a class="skip-link" href="#daily-content">跳至今日内容</a>
 <header class="paper-header">
   <div class="utility-bar page-shell">
-    <a class="utility-link" href="../about.html">关于日报</a>
-    <p id="issueLabel">AI 日报</p>
-    <a class="utility-link" href="../archive.html">历史归档</a>
+    <p class="utility-tagline">ARTIFICIAL INTELLIGENCE DAILY</p>
+    <nav class="site-nav" aria-label="站点导航">
+      <a class="utility-link" href="../index.html">今日版</a>
+      <a class="utility-link" href="../archive.html">历史归档</a>
+      <a class="utility-link" href="../deals.html">优惠速递</a>
+      <a class="utility-link" href="../about.html">关于日报</a>
+    </nav>
   </div>
   <div class="masthead page-shell">
-    <p class="masthead-kicker">ARTIFICIAL INTELLIGENCE DAILY</p>
     <a class="masthead-title" href="../index.html" aria-label="AI 日报首页"><span>AI</span> 日报</a>
     <p class="masthead-note">记录每日值得关注的人工智能进展</p>
   </div>
@@ -32,7 +38,7 @@
         <p id="displayDate">2026年11月25日</p>
         <p class="edition-issue">第 66 期 · 18 条</p>
       </div>
-      <span>每日 18:00 更新</span>
+      <span class="edition-schedule">每日 18:00 更新</span>
     </div>
   </div>
 </header>
@@ -51,7 +57,7 @@
 <section class="edition-band" id="band-models" aria-labelledby="band-models-title">
   <header class="band-head">
     <h2 id="band-models-title">模型与产品</h2>
-    <p>6 条</p>
+    <p>5 条</p>
   </header>
   <div class="band-feature"><article class="digest-item digest-item--feature">
   <h3><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" target="_blank" rel="noopener noreferrer">OpenAI称GPT-6模型可用推理和代码设计蛋白质</a></h3>
@@ -62,11 +68,6 @@
   <h3><a href="https://www.qbitai.com/2026/11/512454.html" target="_blank" rel="noopener noreferrer">高德发布通用交互式世界模型ABot-World 0.5</a></h3>
   <p class="digest-summary">高德发布ABot-World 0.5，新增攻击、跳跃、驾驶等技能，首次支持音画同步生成和自然语言实时重塑世界。该模型在WBench评测中取得物理性和总分第一，并已在交互式世界模型工坊开放体验。</p>
   <p class="edition-meta">模型发布 · <a class="meta-source" href="https://www.qbitai.com/2026/11/512454.html" target="_blank" rel="noopener noreferrer">qbitai.com</a> · 11月24日</p>
-</article>
-<article class="digest-item digest-item--important">
-  <h3><a href="https://cn.ai123.com/news/19075" target="_blank" rel="noopener noreferrer">Anthropic升级MCP协议新增三项能力</a></h3>
-  <p class="digest-summary">Anthropic宣布MCP开发者工具SDK月下载量超过7亿次，并上线多项升级。Skills over MCP进入公开测试，Tasks支持耗时任务后台异步执行，Elicitation在敏感操作前要求用户确认。</p>
-  <p class="edition-meta">开源生态 · <a class="meta-source" href="https://cn.ai123.com/news/19075" target="_blank" rel="noopener noreferrer">cn.ai123.com</a> · 11月24日</p>
 </article>
 <article class="digest-item digest-item--more">
   <h3><a href="https://m.ithome.com/html/1031977.htm" target="_blank" rel="noopener noreferrer">阿里千问Go全面开放免费代打电话服务</a></h3>
@@ -126,6 +127,17 @@
   <p class="edition-meta">安全事件 · <a class="meta-source" href="https://www.cnbc.com/2026/11/24/signal-airlines-banks-ai-limit.html" target="_blank" rel="noopener noreferrer">cnbc.com</a> · 11月24日</p>
 </article></div>
 </section>
+<section class="edition-band" id="band-opensource" aria-labelledby="band-opensource-title">
+  <header class="band-head">
+    <h2 id="band-opensource-title">开源与社区</h2>
+    <p>1 条</p>
+  </header>
+  <div class="band-body" data-cols="1"><article class="digest-item digest-item--important">
+  <h3><a href="https://cn.ai123.com/news/19075" target="_blank" rel="noopener noreferrer">Anthropic升级MCP协议新增三项能力</a></h3>
+  <p class="digest-summary">Anthropic宣布MCP开发者工具SDK月下载量超过7亿次，并上线多项升级。Skills over MCP进入公开测试，Tasks支持耗时任务后台异步执行，Elicitation在敏感操作前要求用户确认。</p>
+  <p class="edition-meta">开源生态 · <a class="meta-source" href="https://cn.ai123.com/news/19075" target="_blank" rel="noopener noreferrer">cn.ai123.com</a> · 11月24日</p>
+</article></div>
+</section>
 <section class="edition-band" id="briefs" aria-labelledby="briefs-title">
   <header class="band-head">
     <h2 id="briefs-title">今日简讯</h2>
@@ -133,7 +145,7 @@
   </header>
   <ul class="band-body brief-list" data-cols="3"><li class="brief-item">
   <p class="brief-text">曾负责Grok大规模推理基础设施的xAI前核心成员吴衎将回归中国科大，任助理教授并启动招生。</p>
-  <p class="edition-meta"><a class="meta-source" href="https://jigou.jiqizhixin.com/articles/2026-11-25-5" target="_blank" rel="noopener noreferrer">jigou.jiqizhixin.com</a> · 11月25日 · <span class="meta-pending">待核</span></p>
+  <p class="edition-meta"><a class="meta-source" href="https://jigou.jiqizhixin.com/articles/2026-11-25-5" target="_blank" rel="noopener noreferrer">jigou.jiqizhixin.com</a> · 11月25日</p>
 </li>
 <li class="brief-item">
   <p class="brief-text">苹果空间智能首席科学家权龙离职创办Envision AI，称复杂场景三维建模成本可降至10美元以内。</p>
@@ -154,11 +166,18 @@
 </section>
 <nav class="edition-footer" aria-label="日报前后期导航">
   <a class="edition-jump edition-jump--older" href="2026-11-24.html"><span>较早一期</span><strong>2026-11-24</strong></a>
-  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 66 期</strong></a>
-  <a class="edition-jump edition-jump--newer is-disabled" aria-disabled="true"><span>较新一期</span><strong>当前最新</strong></a>
+  <a class="edition-archive" href="../archive.html"><span>历史归档</span><strong>共 73 期</strong></a>
+  <a class="edition-jump edition-jump--newer" href="2026-11-26.html"><span>较新一期</span><strong>2026-11-26</strong></a>
 </nav>
   </article>
 </main>
-  <footer class="paper-footer page-shell"><p>AI 日报 · 每日 18:00 更新</p></footer>
+  <footer class="paper-footer page-shell">
+    <p>AI 日报 · 每日 18:00 更新</p>
+    <div class="paper-footer-links">
+      <a href="../archive.html">历史归档</a>
+      <a href="../deals.html">优惠速递</a>
+      <a href="../about.html">关于日报</a>
+    </div>
+  </footer>
 </body>
 </html>
