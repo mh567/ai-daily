@@ -80,11 +80,13 @@ html {
 
 body {
   margin: 0;
+  padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
   color: var(--ink);
   background: var(--paper);
   font-family: var(--sans);
   font-size: var(--text-body);
   line-height: 1.75;
+  overflow-wrap: break-word;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -107,7 +109,7 @@ button, select {
 }
 
 .page-shell {
-  width: var(--page);
+  width: min(var(--page), calc(100% - 24px));
   margin-inline: auto;
 }
 
@@ -122,8 +124,8 @@ button, select {
 
 .skip-link {
   position: fixed;
-  inset-block-start: var(--space-2);
-  inset-inline-start: var(--space-2);
+  inset-block-start: max(var(--space-2), env(safe-area-inset-top, 0px));
+  inset-inline-start: max(var(--space-2), env(safe-area-inset-left, 0px));
   z-index: 30;
   padding: var(--space-2) var(--space-4);
   background: var(--ink);
@@ -538,7 +540,7 @@ button, select {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: var(--space-4);
-  padding-block: var(--space-6) var(--space-12);
+  padding-block: var(--space-6) calc(var(--space-12) + env(safe-area-inset-bottom, 0px));
   color: var(--ink-soft);
   font-size: var(--text-caption);
   letter-spacing: 0.05em;
@@ -563,21 +565,44 @@ button, select {
   color: var(--accent);
 }
 
-/* ---------- 响应式断点 ---------- */
-@media (max-width: 760px) {
-  :root {
-    --page: calc(100vw - 32px);
-  }
+/* ---------- 响应式与多形态适配（直板 / 阔直板 / 阔折叠 / 大折叠 / 三折叠） ---------- */
 
+/* 中等折叠态 / 大折叠内屏过渡区（600px ~ 839px，对应 HarmonyOS md 档位） */
+@media (max-width: 839px) {
+  .about-layout {
+    grid-template-columns: 204px minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 679px) {
   .utility-tagline {
     display: none;
   }
 
   .site-nav {
     width: 100%;
+    max-width: 30rem;
     justify-content: space-between;
-    margin-inline-start: 0;
+    margin-inline: auto;
     gap: var(--space-2);
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    padding-block: var(--space-6) var(--space-8);
+  }
+
+  .publication-note {
+    position: static;
+  }
+}
+
+/* 手机 / 阔直板 / 阔折叠竖握 / 大折叠外屏与分屏（< 600px，对应 HarmonyOS sm 档位） */
+@media (max-width: 599px) {
+  :root {
+    --page: calc(100vw - 32px);
   }
 
   .utility-link {
@@ -614,16 +639,6 @@ button, select {
     max-width: 52ch;
   }
 
-  .about-layout {
-    grid-template-columns: 1fr;
-    gap: var(--space-8);
-    padding-block: var(--space-6) var(--space-8);
-  }
-
-  .publication-note {
-    position: static;
-  }
-
   .principles {
     grid-template-columns: 1fr;
     gap: var(--space-3);
@@ -632,7 +647,7 @@ button, select {
   .paper-footer {
     flex-direction: column;
     align-items: flex-start;
-    padding-block: var(--space-5) var(--space-10);
+    padding-block: var(--space-5) calc(var(--space-10) + env(safe-area-inset-bottom, 0px));
   }
 }
 
@@ -643,6 +658,64 @@ button, select {
 
   .edition-inner {
     gap: var(--space-2);
+  }
+}
+
+/* 超窄外屏与多窗窄分屏（<= 350px，如 Pura X 1:1 外屏 326px） */
+@media (max-width: 350px) {
+  .utility-link {
+    font-size: var(--text-caption);
+    letter-spacing: 0.01em;
+  }
+
+  .edition-issue {
+    padding-inline-start: var(--space-2);
+  }
+}
+
+/* 矮宽视口紧凑模式（Pura X 1:1 方形外屏 326×326 / 16:10 阔屏横握 707×440） */
+@media (max-height: 520px) {
+  .utility-bar {
+    min-block-size: 2.25rem;
+  }
+
+  .utility-link {
+    min-block-size: 2.25rem;
+  }
+
+  .masthead {
+    padding-block: var(--space-2);
+  }
+
+  .masthead-title {
+    font-size: clamp(1.625rem, 1.35rem + 1.8vw, 2.25rem);
+    line-height: 1.05;
+  }
+
+  .masthead-note {
+    display: none;
+  }
+
+  .edition-inner {
+    min-block-size: 2.125rem;
+  }
+
+  .compact-masthead {
+    min-block-size: 2.875rem;
+    padding-block: var(--space-2);
+  }
+
+  .paper-main {
+    padding-block-start: var(--space-4);
+  }
+}
+
+/* 大屏触控防误触增强（大折叠与三折叠展开态下的粗指针手指操作） */
+@media (pointer: coarse) {
+  .paper-footer a {
+    min-block-size: 2.75rem;
+    display: inline-flex;
+    align-items: center;
   }
 }
 

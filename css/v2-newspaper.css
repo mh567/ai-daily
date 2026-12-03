@@ -11,23 +11,34 @@
   border-block-end: 2px solid var(--rule-dark);
 }
 
-@media (min-width: 880px) {
+/* 大折叠展开态与阔屏横握（>= 680px，覆盖 Mate X 系列内屏 ~732px 与 Pura X 横屏 ~707px）即开启头版主副双栏 */
+@media (min-width: 680px) {
   .edition-front:has(.deals-ticker) {
-    grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.95fr);
-    gap: clamp(2rem, 4vw, 3.5rem);
+    grid-template-columns: minmax(0, 1.38fr) minmax(228px, 0.88fr);
+    gap: clamp(1.5rem, 3.2vw, 3.5rem);
     align-items: start;
   }
 
   .edition-front:not(:has(.deals-ticker)) .lead-footer {
     display: grid;
-    grid-template-columns: minmax(0, 1.65fr) minmax(220px, 0.85fr);
-    gap: clamp(2rem, 4vw, 3.5rem);
+    grid-template-columns: minmax(0, 1.5fr) minmax(190px, 0.78fr);
+    gap: clamp(1.5rem, 3.2vw, 3.5rem);
     align-items: start;
   }
 
   .edition-front:not(:has(.deals-ticker)) .lead-meta {
     padding-block-start: var(--space-3);
     border-block-start: 1px solid var(--rule);
+  }
+}
+
+@media (min-width: 920px) {
+  .edition-front:has(.deals-ticker) {
+    grid-template-columns: minmax(0, 1.65fr) minmax(280px, 0.95fr);
+  }
+
+  .edition-front:not(:has(.deals-ticker)) .lead-footer {
+    grid-template-columns: minmax(0, 1.65fr) minmax(220px, 0.85fr);
   }
 }
 
@@ -253,11 +264,11 @@
   margin: 0;
 }
 
-@media (min-width: 780px) {
+@media (min-width: 640px) {
   .band-feature .digest-item--feature {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-    gap: var(--space-2) clamp(1.75rem, 3.5vw, 3rem);
+    gap: var(--space-2) clamp(1.5rem, 3.2vw, 3rem);
     align-items: start;
   }
 
@@ -618,18 +629,28 @@
   text-wrap: pretty;
 }
 
-/* ---------- 响应式适配 ---------- */
-@media (max-width: 980px) {
+/* ---------- 响应式与折叠屏多形态适配 ---------- */
+
+/* 三栏简讯仅在 >= 920px（三折叠全展开 / 平板横屏 / 桌面）启用；大折叠内屏保持两栏 */
+@media (max-width: 919px) {
   .brief-list[data-cols="3"] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .archive-month {
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: var(--space-3) var(--space-6);
+  }
+}
+
+@media (max-width: 759px) {
   .history-list {
     grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 760px) {
+/* 对齐 HarmonyOS sm (< 600px)：直板、阔直板竖屏、阔折叠竖屏与外屏切换为单列 */
+@media (max-width: 599px) {
   .band-body[data-cols="2"],
   .brief-list[data-cols="3"],
   .brief-list[data-cols="2"] {
@@ -678,5 +699,32 @@
   .hist-title {
     white-space: normal;
     overflow: visible;
+  }
+}
+
+/* 矮视口（阔折叠方形外屏 / 横握）精简头版内边距，首屏露出更多正文 */
+@media (max-height: 520px) {
+  .edition-front {
+    padding-block: var(--space-3) var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .edition-lead h1 {
+    font-size: clamp(1.375rem, 1.15rem + 1.5vw, 2rem);
+    margin-block-end: var(--space-2);
+  }
+}
+
+/* 大折叠 / 三折叠展开态粗指针触控间距保障 */
+@media (pointer: coarse) {
+  .deal-item a,
+  .archive-month li > a,
+  .history-list li {
+    min-block-size: 2.75rem;
+    align-content: center;
+  }
+
+  .deal-archive-title {
+    padding-block: 0.25rem;
   }
 }
