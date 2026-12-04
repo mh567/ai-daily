@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "start": "2026-12-03 18:00",
+    "end": "2026-12-04 18:00"
+  },
+  "headline": {
+    "title": "Anthropic将加入纳斯达克100指数",
+    "summary": "纳斯达克表示，Anthropic将在12月按新上市公司快速纳入规则加入纳斯达克100指数。该公司11月完成史上最大IPO，股价收于121.04美元，较111.50美元的上市首日开盘价上涨8%。",
+    "type": "funding",
+    "importance": "P1",
+    "source_url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+    "source_published_date": "2026-12-04",
+    "event_date": "2026-12-04"
+  },
+  "news": [
+    {
+      "title": "美远程访问新规重塑英伟达对华算力市场",
+      "summary": "美国新的远程访问规则限制中国企业获取先进英伟达算力，买家和云厂商正重新评估中国公司如何使用这些计算资源。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "阿里开源Qwen4-35B-A3B模型",
+      "summary": "阿里12月4日开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，原生支持多模态理解与百万上下文，平头哥真武芯片提供大规模推理服务。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_url": "https://36kr.com/newsflashes/4097585141679366?f=rss",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "title": "黄仁勋称因检查受阻停供Megaspeed",
+      "summary": "黄仁勋在参议院银行委员会听证会上称，因Megaspeed拒绝设备检查，英伟达于2025年6月停止向其供应AI芯片；他将决定归因于总法律顾问，并承诺调查是否通知商务部。",
+      "type": "policy",
+      "importance": "P1",
+      "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "title": "Cloudflare提前量子安全迁移至2027年",
+      "summary": "德国联邦网络安全局BSI加入NSA、CISA等机构对抗量子加密的警告，Cloudflare将量子安全迁移时间表提前两年至2027年。",
+      "type": "security",
+      "importance": "P1",
+      "source_url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "Ai2发布开放视觉语言模型Molmo 3",
+      "summary": "Ai2发布Molmo 3，开放权重、数据和代码，整合场景几何理解、3D grounding与空间及具身推理，同时保留图像和视频理解能力。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "OpenAI因数据中心气候影响遭人权投诉",
+      "summary": "一份提交联合国人权理事会的投诉指OpenAI未能防止数据中心能耗通过气候变化造成“人权损害”；投诉不具法律约束力，但倡导者希望推动未来诉讼。",
+      "type": "policy",
+      "importance": "P2",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "title": "字节Seed更新音频模型Seed Audio 1.5",
+      "summary": "字节跳动豆包大模型团队Seed更新Seed Audio 1.5，重点在语义理解与声学特征对齐，让模型先理解潜台词再匹配气口、停顿和语速。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://www.itbear.com.cn/html/2026-12/1611820.html",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "title": "Gemini API支持对话中途更新指令",
+      "summary": "Gemini API通过Interactions API预览支持对话中途更新系统指令或工具，同时保持提示缓存，便于长时智能体适应规则变化。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "title": "Automattic收购AI设计工具Miles",
+      "summary": "Automattic收购WordPress AI设计代理Miles，创始人Andy Peatling曾创办被其收购的BuddyPress；Miles可从文本、现有网站或文档生成设计并导出区块主题。",
+      "type": "funding",
+      "importance": "P2",
+      "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "Intuit与OpenAI构建NightFalcon安全系统",
+      "summary": "Intuit与OpenAI构建NightFalcon AI安全审查系统，结合Intuit业务上下文与OpenAI模型自动调查漏洞并指导修复；87%发现被确认为已修复漏洞。",
+      "type": "product",
+      "importance": "P2",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "Mistral将Transformer用于碰撞物理",
+      "summary": "Mistral将Transformer架构用于车辆碰撞物理，新模型Crashtral在数秒内计算正面碰撞变形，基于超过4万次模拟训练，权重将发布。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "英国AISI称领先AI模型更难监控",
+      "summary": "英国AI安全研究所报告称领先AI模型越来越难监控；GPT-6 Astra解决复杂数学题无可见计算过程，Claude Mythos 5.2有96%概率怀疑自己在被测试。",
+      "type": "policy",
+      "importance": "P2",
+      "source_url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "微软约6万名员工的自愿买断计划临近截止，企业界关注AI对用工的重塑。",
+      "source_url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "text": "Claude研究模型否定希尔伯特空间不变子空间问题，论文通过Lean 4验证。",
+      "source_url": "https://www.qbitai.com/2026/12/514860.html",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "text": "NVIDIA称Groq 3 LPX系统用于量子纠错，Atom Computing和Infleqtion加入其量子研究生态。",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    },
+    {
+      "text": "黑五数据显示AI代理购买仅占整体销售一小部分，消费者仍不愿把钱包交给AI代理。",
+      "source_url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04"
+    }
+  ],
+  "deals": [
+    {
+      "title": "Google AI会员每月可领API赠金",
+      "summary": "Google AI Pro/Ultra订阅用户用主Google账号登录AI Studio领取每月API赠金；新Prepay账户需先充值至少5美元，Ultra 20x最高100美元。",
+      "tag": "API赠金",
+      "source_url": "https://lowseek.ai/d/2750",
+      "source_published_date": "2026-12-03",
+      "event_date": "2026-12-03"
+    },
+    {
+      "title": "Google AI Studio提供Gemini免费层",
+      "summary": "开发者用Google AI Studio API密钥可访问Gemini免费层，含15次/分钟、1500次/天、100万tokens/分钟（Gemini 2.5 Flash）。",
+      "tag": "免费层",
+      "source_url": "https://github.com/juspay/neurolink/blob/04c563e714cb781e1cf455dad833ef47cb5e5f20/docs/getting-started/providers/google-ai.md",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    },
+    {
+      "title": "腾讯云DeepSeek-V4-Pro错峰五折",
+      "summary": "DeepSeek-V4-Pro在腾讯云TokenHub按峰谷计价，空闲时段输入4.5元、输出13.5元/百万tokens，高峰为其2倍，高峰仅工作日两段。",
+      "tag": "错峰五折",
+      "source_url": "https://cloud.tencent.cn/developer/article/2799637",
+      "source_published_date": "2026-12-02",
+      "event_date": "2026-12-02"
+    }
+  ],
+  "_meta": {
+    "model": "deepseek-v4-flash",
+    "generated_at": "2026-12-04T17:48:33.030878+08:00",
+    "usage": {
+      "input_tokens": 44335,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 26024,
+      "output_tokens_details": {
+        "reasoning_tokens": 23312
+      },
+      "total_tokens": 70359
+    },
+    "search_results": 192,
+    "candidates": {
+      "news": 120,
+      "community": 50,
+      "project": 22
+    },
+    "queries": [
+      {
+        "slot": "国内大厂",
+        "query": "字节 豆包 模型 升级",
+        "priority": 1,
+        "why": "豆包模型/产品升级是高频焦点，可能带动应用与 API 变化。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "阿里 Qwen 开源 发布",
+        "priority": 1,
+        "why": "阿里 Qwen 当天可能迭代或开源，影响国内开源生态与云 API。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "月之暗面 Kimi 发布",
+        "priority": 1,
+        "why": "Kimi 新模型或产品动作是国内创业公司高优先级事件。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "DeepSeek V4 开源",
+        "priority": 1,
+        "why": "DeepSeek 新版本开源可能引发国内模型与价格连锁反应。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "OpenAI GPT-5.5 发布",
+        "priority": 1,
+        "why": "OpenAI 头部模型版本迭代是当天最高影响潜在线索。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Anthropic Claude Opus 5",
+        "priority": 1,
+        "why": "Claude 新旗舰发布或能力更新会影响模型竞争格局。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Google Gemini 3.5",
+        "priority": 1,
+        "why": "Gemini 版本更新与 API 能力变化需重点检索。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "ChatGPT Agent 更新",
+        "priority": 1,
+        "why": "ChatGPT Agent 功能更新可能定义消费级/办公 Agent 竞争。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "MCP 协议 更新",
+        "priority": 1,
+        "why": "MCP 生态更新频繁，可能影响 Agent 工具链。"
+      },
+      {
+        "slot": "资本",
+        "query": "Thinking Machines 融资",
+        "priority": 1,
+        "why": "明星 AI 公司融资是高影响资本事件。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "OpenAI 版权 诉讼",
+        "priority": 1,
+        "why": "OpenAI 版权诉讼进展可能影响模型训练与内容授权。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "Nvidia B300 出货",
+        "priority": 1,
+        "why": "B300 出货与供给决定头部算力供给节奏。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "NeurIPS 论文 大模型",
+        "priority": 1,
+        "why": "NeurIPS 期间论文集中，可能出现高影响研究。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "OpenAI API 降价",
+        "priority": 1,
+        "why": "OpenAI API 官方降价是高影响近期福利动作。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "DeepSeek API 降价",
+        "priority": 1,
+        "why": "DeepSeek 价格调整可能引发国内 API 价格战。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "腾讯 混元 模型 发布",
+        "priority": 2,
+        "why": "腾讯混元新版本、合作或行业方案可能披露。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "百度 文心 模型 更新",
+        "priority": 2,
+        "why": "文心模型迭代与行业合作是百度当天重要变量。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "智谱 GLM 发布",
+        "priority": 2,
+        "why": "智谱新模型或 API 更新可能发布，需覆盖国内头部模型。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "阶跃星辰 开源 模型",
+        "priority": 2,
+        "why": "阶跃星辰新模型开源或迭代值得追踪。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "abot-world 发布",
+        "priority": 2,
+        "why": "近期新实体 abot-world 若有新发布，应优先纳入候选。"
+      },
+      {
+        "slot": "国内创业公司",
+        "query": "MiniMax 融资",
+        "priority": 2,
+        "why": "MiniMax 融资/估值进展可能成为资本与模型双重信号。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Astra 模型 发布",
+        "priority": 2,
+        "why": "近期新实体 Astra 若有模型发布，需单独召回。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "xAI Grok 5 发布",
+        "priority": 2,
+        "why": "Grok 新版本发布或 API 更新是头部模型变量。"
+      },
+      {
+        "slot": "模型发布",
+        "query": "Meta Llama 5 开源",
+        "priority": 2,
+        "why": "Llama 新版权重发布会影响开源生态与部署工具。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Claude Code 更新",
+        "priority": 2,
+        "why": "Claude Code 更新可能影响编码 Agent 市场。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Cursor 新功能",
+        "priority": 2,
+        "why": "Cursor 编码工具更新与用户增长是产品应用重点。"
+      },
+      {
+        "slot": "产品应用",
+        "query": "Charm AI 产品",
+        "priority": 2,
+        "why": "近期新实体 Charm 若有产品上线，需覆盖新玩法。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "FDA 医疗 AI 批准",
+        "priority": 2,
+        "why": "医疗 AI 获批是高影响行业落地与监管信号。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "vLLM 新版本",
+        "priority": 2,
+        "why": "vLLM 推理引擎版本更新影响部署效率与生态。"
+      },
+      {
+        "slot": "开源工具",
+        "query": "CellGemma 开源",
+        "priority": 2,
+        "why": "近期新实体 CellGemma 若开源，需追踪模型与工具生态。"
+      },
+      {
+        "slot": "资本",
+        "query": "Axiom AI 融资",
+        "priority": 2,
+        "why": "近期新实体 Axiom 若有融资动作，应纳入资本候选。"
+      },
+      {
+        "slot": "资本",
+        "query": "Figure AI 融资",
+        "priority": 2,
+        "why": "人形机器人融资进展反映 AI 资本热度。"
+      },
+      {
+        "slot": "资本",
+        "query": "Cerebras IPO",
+        "priority": 2,
+        "why": "AI 芯片公司 IPO 进展是资本与算力交叉线索。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "欧盟 AI 法案 处罚",
+        "priority": 2,
+        "why": "欧盟 AI 法案执法与处罚是监管高影响事件。"
+      },
+      {
+        "slot": "监管法律",
+        "query": "Google 反垄断 AI",
+        "priority": 2,
+        "why": "Google 反垄断与 AI 业务交叉可能产生新裁定。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "台积电 CoWoS 产能",
+        "priority": 2,
+        "why": "CoWoS 产能是 AI 芯片供应链关键瓶颈。"
+      },
+      {
+        "slot": "算力芯片",
+        "query": "美国 AI 芯片 出口管制",
+        "priority": 2,
+        "why": "出口管制变化会影响全球算力与模型训练。"
+      },
+      {
+        "slot": "安全事件",
+        "query": "Claude 越狱 漏洞",
+        "priority": 2,
+        "why": "Claude 越狱与模型安全漏洞需覆盖。"
+      },
+      {
+        "slot": "安全事件",
+        "query": "ChatGPT 数据泄露",
+        "priority": 2,
+        "why": "ChatGPT 数据泄露或漏洞是高传播安全事件。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "SWE-bench 新纪录",
+        "priority": 2,
+        "why": "SWE-bench 新纪录反映编码 Agent 能力变化。"
+      },
+      {
+        "slot": "研究评测",
+        "query": "Artificial Analysis 榜单",
+        "priority": 2,
+        "why": "模型榜单变化可快速识别新模型能力位置。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "OpenAI 高管 离职",
+        "priority": 2,
+        "why": "OpenAI 高管与组织变动可能影响产品与战略。"
+      },
+      {
+        "slot": "商业化组织",
+        "query": "AI 公司 裁员",
+        "priority": 2,
+        "why": "AI 公司裁员/重组反映商业化与成本压力。"
+      },
+      {
+        "slot": "优惠福利",
+        "query": "Gemini API 新用户赠金",
+        "priority": 2,
+        "why": "Gemini API 新用户赠金或额度变化值得追踪。"
+      },
+      {
+        "slot": "国内大厂",
+        "query": "华为 盘古 行业 合作",
+        "priority": 3,
+        "why": "盘古大模型行业落地与生态合作需要补充覆盖。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "银行 大模型 风控",
+        "priority": 3,
+        "why": "金融行业大模型风控案例值得覆盖。"
+      },
+      {
+        "slot": "行业落地",
+        "query": "法院 AI 辅助 判决",
+        "priority": 3,
+        "why": "法律 AI 落地与争议可能成为监管/行业交叉新闻。"
+      }
+    ],
+    "query_fallback": false,
+    "query_adjustments": [],
+    "coverage": {
+      "watch": [
+        "DeepSeek V4",
+        "Claude Opus 5",
+        "Gemini 3.5",
+        "GPT-5.5",
+        "abot-world",
+        "Axiom AI",
+        "CellGemma",
+        "Charm AI",
+        "OpenAI API 降价"
+      ],
+      "vocab_learned": 473,
+      "anchor_rejected": 101,
+      "deal_candidates": 50,
+      "gate_dropped": {
+        "v2ex": 4,
+        "hackernews": 7,
+        "nodeseek": 7
+      },
+      "vocab_seeds_hit": 352,
+      "deal_candidates_pooled": 47
+    },
+    "retry_feedback": false
+  }
+}
