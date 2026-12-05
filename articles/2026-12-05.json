@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "start": "2026-12-04 18:00",
+    "end": "2026-12-05 18:00"
+  },
+  "headline": {
+    "title": "Anthropic称多数Claude模型训练算力低于10^26 FLOPs",
+    "summary": "Anthropic联合创始人Sam McCandlish 12月4日表示，今年发布的大多数Claude模型训练算力低于10²⁶ FLOPs，部分明显更低；他称近期能力提升大量来自算法改进，并建议将监管门槛下调至10²⁵ FLOPs，避免只盯单次训练算力。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2026-12-05",
+    "event_date": "2026-12-05",
+    "source_url": "https://www.sohu.com/a/1110785185_122014422?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.12.1796457310545RJwTqPd_7746"
+  },
+  "news": [
+    {
+      "title": "OpenAI总裁要求员工承受上市公司审视压力",
+      "summary": "OpenAI总裁Greg Brockman在内部备忘录中要求员工为上市后的“更严格审视”做准备，称应承受与规范经营相关的压力；公司今年6月已向SEC秘密提交招股书，高管仍瞄准2027年上市。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-05",
+      "event_date": "2026-12-05",
+      "source_url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+    },
+    {
+      "title": "研究称Claude Code在公共仓库暴露大量密钥",
+      "summary": "Apiiro称Claude Code将“不再询问”的权限规则写入本地settings.local.json，可能把命令中的凭证一并提交；其在公共仓库检出1122个密钥，GitGuardian又在相关文件发现31088个密钥，其中5343个仍有效，63个组织受影响。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "source_url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "黄仁勋已同意于12月10日出席美国众议院情报委员会的机密听证，委员会主席称将借此追问国家安全关切。",
+      "source_published_date": "2026-12-05",
+      "event_date": "2026-12-05",
+      "source_url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+    },
+    {
+      "text": "Meta将未标注的逼真AI内容排除出Instagram推荐，并把标注要求扩大到逼真图像，未标注帖子会限流、屡犯者内容移出推荐。",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "source_url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/"
+    },
+    {
+      "text": "字节跳动旗下豆包工作12月3日向企业客户开放“AI同事”，企业可在飞书创建拥有独立身份、部门和权限的共用智能体并接入MES、CRM等系统。",
+      "source_published_date": "2026-12-05",
+      "event_date": "2026-12-05",
+      "source_url": "https://m.thepaper.cn/newsDetail_forward_34626123"
+    },
+    {
+      "text": "《金融时报》称，OpenAI与Anthropic未公开研究触发美国机构和科技公司近期对后量子加密迁移的警告，称新发现影响其他在用算法而RSA-2048暂未受影响。",
+      "source_published_date": "2026-12-04",
+      "event_date": "2026-12-04",
+      "source_url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+    }
+  ],
+  "deals": []
+}
