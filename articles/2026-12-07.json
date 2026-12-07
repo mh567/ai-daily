@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06 18:00",
+    "end": "2026-12-07 18:00"
+  },
+  "headline": {
+    "title": "中国电信发布Xing4.1-Preview：285B、8192张昇腾训练",
+    "summary": "中国电信星辰大模型Xing4.1-Preview在12月7日生态大会正式发布，总参数2850亿、激活参数170亿，支持百万Token上下文，主打Coding与长程Agent任务，并称由8192张昇腾训练。",
+    "type": "model_release",
+    "importance": "P1",
+    "source_published_date": "2026-12-07",
+    "event_date": "2026-12-07",
+    "source_url": "https://www.qbitai.com/2026/12/515753.html"
+  },
+  "news": [
+    {
+      "title": "阿里开源Qwen4-35B-A3B：Apache 2.0、百万上下文",
+      "summary": "阿里Qwen团队12月4日发布Qwen4-35B-A3B开放权重模型，总参数350亿、推理激活约30亿，支持文本/图像/视频与约100万Token上下文，采用Apache 2.0，4比特版约33GB。",
+      "type": "opensource",
+      "importance": "P1",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://news.yahoo.co.jp/articles/ae81f47686cc5860479c9a57ee8561f5b8f19932"
+    },
+    {
+      "title": "美司法部长称无证据显示英伟达违法，但出口调查继续",
+      "summary": "美国司法部长Todd Blanche 12月6日称，未发现英伟达或其CEO黄仁勋违反刑事法律的证据，但司法部仍在就企业如何将服务器运往中国开展多项调查。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "title": "Gemini 4 Neon上线两周：API处理量破100万亿Token",
+      "summary": "Google CEO Pichai披露Gemini 4 Neon上线两周后，API累计处理量超100万亿Token、处理速度较前代提升50%，Antigravity日活增超60%，Google AI Ultra付费订阅翻倍以上。",
+      "type": "product",
+      "importance": "P1",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://www.digitaltoday.co.kr/cn/view/135817/gemini-4-neon-boosts-google-ai-usage-to-record-highs-paid-subscribers-more-than-double"
+    },
+    {
+      "title": "Anthropic推出Claude Ship智能体套件",
+      "summary": "Anthropic 12月7日推出Claude Ship智能体套件，面向Team/Enterprise，可审查GitHub PR、推送修复并按策略批准变更；Code Review已正式发布，PR Steward与Claude Approvals仍处测试阶段。",
+      "type": "product",
+      "importance": "P1",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://xiouwang.cn/webnews/16593.html"
+    },
+    {
+      "title": "字节Seed TTS 3.0定价出炉：千字成本不到ElevenLabs一半",
+      "summary": "字节11月30日发布Seed Audio 1.5、12月1日上线Seed TTS 3.0，TTS 3.0定价每百万字符20美元，合成千字成本不到ElevenLabs v3一半；Seed Audio 1.5已接入即梦，12月2日起向CapCut/Dreamina付费用户推送。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://www.tmtpost.com/8231109.html"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "OpenAI与Anthropic将后量子加密迁移时间表从数年后提前到2027年上半年，关键系统更早迁移。",
+      "source_published_date": "2026-12-06",
+      "event_date": "2026-12-06",
+      "source_url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+      "text": "CBS称美司法部正调查前Megaspeed高管Alice Huang是否违反外国代理人登记法，FBI也在审查相关行为。",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+    },
+    {
+      "text": "AI应用构建平台Anything宣布关闭其AI app builder，12月11日停用编辑器、2027年1月4日停止托管，用户须在3月4日前导出项目。",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "text": "字节Seed负责人朱文佳12月3日解释公司不采用模型蒸馏，理由是收益递减且会削弱研究者形成原创方法论的能力。",
+      "source_published_date": "2026-12-07",
+      "event_date": "2026-12-07",
+      "source_url": "https://kr-asia.com/why-bytedances-seed-team-decided-against-ai-model-distillation?utm_source=pixelstech.net"
+    }
+  ],
+  "deals": []
+}
