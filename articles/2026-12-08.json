@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07 18:00",
+    "end": "2026-12-08 18:00"
+  },
+  "headline": {
+    "title": "OpenAI推出GPT-6.2 Cyber网络安全模型",
+    "summary": "OpenAI在AWS re:Invent发布专攻网络攻防的GPT-6.2 Cyber，并纳入受控安全计划Daybreak；同日披露的AISI Zero Energy靶场中，GPT-6.2 Astra 12次测试全部通关。",
+    "type": "security",
+    "importance": "P1",
+    "source_published_date": "2026-12-08",
+    "event_date": "2026-12-08",
+    "source_url": "https://www.cjcn.com.cn/news/show-501226.html"
+  },
+  "news": [
+    {
+      "title": "DeepSeek-V4-Flash API进入公测",
+      "summary": "DeepSeek-V4-Flash API开放公测，调用方式不变；官方称其智能体能力显著增强，基准结果远超V4-Pro-Preview，并原生支持Responses API格式、适配Codex。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://apidir.dev/signals/events/deepseek-v4-flash-vision-exp-release-2026-12-08-b41b9d63"
+    },
+    {
+      "title": "腾讯叫停混元额度试点，取消外部模型占比限制",
+      "summary": "腾讯HR项目组叫停原定推广混元Hy4的内部Token额度试点，12月7日起取消外部模型额度比例限制并向员工致歉；2027年后改为各部门在总预算内自主分配额度。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://mp.ofweek.com/ai/a156714979627"
+    },
+    {
+      "title": "OpenAI上线GPT-6.2 Astra/Sol接口并下调Sol定价",
+      "summary": "OpenAI在Responses与Chat Completions API上线GPT-6.2 Astra/Sol，将GPT-6 Sol降至每百万输入$2、输出$10，并提示多款GPT-5与o3变体在12月中旬关停。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.findgoodai.com/zh/ai-outpost/openai-gpt-6-2-astra-sol-pricing-20261208/"
+    },
+    {
+      "title": "万斯称黄仁勋听证表明国会应加强出口管制",
+      "summary": "美国副总统万斯称英伟达CEO黄仁勋上周的听证表明国会应更努力加强出口管制，并称黄仁勋被告知不受司法部调查，且他并未被调查。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+    },
+    {
+      "title": "Gemini API速率限制将提升至三倍",
+      "summary": "Google DeepMind称Gemini API全球缓存未命中率较11月29日约减半，并为Gemini 4系列上线最长12小时、免额外存储费的加密SSD持久缓存；产品负责人称已获指示将所有API速率限制提升至三倍。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://en.theblockbeats.news/flash/381606"
+    },
+    {
+      "title": "讯飞医疗XONE登顶ReXrank四项胸部X光任务",
+      "summary": "科大讯飞旗下讯飞医疗的XONE在哈佛医学院ReXrank胸部X光影像所见生成四大数据集均列第一；评测使用美国67个医疗站点1万例未公开病例和CRIMSON临床风险指标。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.qbitai.com/2026/12/515891.html"
+    },
+    {
+      "title": "光合智能发布算力中心物理AI引擎",
+      "summary": "光合智能推出面向算力中心的物理AI引擎，称通过算力-电力-热力协同的秒级仿真，使上海某12MW云数据中心PUE从1.32+降至1.23、空调系统节能超30%。",
+      "type": "compute",
+      "importance": "P2",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.qbitai.com/2026/12/515936.html"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "分析师称AMD的中国敞口与英伟达有实质不同，AMD称其中国和香港收入主要来自不受出口管制的PC、游戏主机和CPU产品。",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+    }
+  ],
+  "deals": []
+}
