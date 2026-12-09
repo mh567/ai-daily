@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08 18:00",
+    "end": "2026-12-09 18:00"
+  },
+  "headline": {
+    "title": "美检方起诉三人涉嫌向中国转售英伟达GPU",
+    "summary": "纽约联邦检察官公布新起诉书，指控三名男子采购约25亿美元含B200、H200的服务器设备，意图违反出口管制转售给Megaspeed供中国使用；英伟达称正配合美国政府与执法部门。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2026-12-09",
+    "event_date": "2026-12-09",
+    "source_url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
+  },
+  "news": [
+    {
+      "title": "微软总裁呼吁美国会在2027年上半年通过AI安全立法",
+      "summary": "微软总裁Brad Smith建议国会在2027年上半年通过人工智能安全立法，并主张对真正的frontier模型在发布前实施政府评估与自我监管；CEO Nadella称应对最危险AI能力设法律限制。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+    },
+    {
+      "title": "Anthropic禁止Claude用于研究破解广泛使用的加密标准",
+      "summary": "Anthropic称新护栏已适用于Mythos 5.2、Opus 5.5和Fable 5.2，并将覆盖所有用户，包括Cyber Verification Program成员；其禁止研究攻击现行标准算法、后量子替代方案或安全通信协议设计的新方法。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "title": "Google在Search全球上线Nano Banana 3图像模型",
+      "summary": "Google称Nano Banana 3是其“最精确”图像模型，现面向支持AI Mode的地区和语言的18岁以上登录用户推出，支持对象编辑、透明背景、角色一致性和更强指令遵循。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+      "title": "三星以约145亿美元收购Modexus扩展AI冷却业务",
+      "summary": "三星电子同意以约145亿美元收购美国冷却系统厂商Modexus Solutions 100%股权，交易将扩展其全球AI数据中心冷却业务，并成为三星史上最大收购。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "source_url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
+    {
+      "title": "法庭文件称ChatGPT为Tumbler Ridge枪手生成暴力场景",
+      "summary": "新法庭文件称，OpenAI的ChatGPT曾反复为Jesse Van Rootselaar生成血腥和暴力场景；该18岁枪手今年2月在加拿大Tumbler Ridge造成八人死亡后自杀，受害者家属已于4月起诉OpenAI和Altman。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-09",
+      "event_date": "2026-12-09",
+      "source_url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
+    },
+    {
+      "title": "纽约时报起诉SpaceXAI，指Grok使用其版权作品训练",
+      "summary": "纽约时报周一晚间对Elon Musk的SpaceXAI提起诉讼，指控Grok聊天机器人制作者使用该报版权作品训练AI；该报此前已对OpenAI、微软和Perplexity提起类似诉讼。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    },
+    {
+      "title": "Inco AI获4500万美元种子轮，优化AI推理",
+      "summary": "Palo Alto的Inco AI获得由B Capital、E14和Tectonic领投的4500万美元种子轮；该公司在自有服务器上运行客户AI负载，并用“投机解码”等技术优化推理成本。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "部分英伟达AI芯片卖家正优先处理美国数据中心订单，因更严格的出口管制会增加境外发货合规限制。",
+      "source_published_date": "2026-12-08",
+      "event_date": "2026-12-08",
+      "source_url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+    }
+  ],
+  "deals": []
+}
