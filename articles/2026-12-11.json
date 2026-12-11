@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10 18:00",
+    "end": "2026-12-11 18:00"
+  },
+  "headline": {
+    "title": "英伟达将保留AI云系统所有权并要求披露终端用户",
+    "summary": "黄仁勋在向美国众议院情报委员会作闭门简报时称，英伟达将采用端到端合规业务模式，向云厂商提供完整系统并保留所有权，要求披露所有终端用户，并在需要时取得美国商务部许可。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2026-12-11",
+    "event_date": "2026-12-11",
+    "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+  },
+  "news": [
+    {
+      "title": "美众议院否决含芯片出口管制条款的国防授权法案",
+      "summary": "美国众议院以197-224否决一项包含芯片出口管制条款的年度国防法案，使MATCH Act、AI Overwatch Act和Chip Security Act等对华AI芯片管制立法推进受挫。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "source_url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+    },
+    {
+      "title": "欧盟拟禁止无人工监督的AI解雇决定",
+      "summary": "欧盟委员会在将于12月15日提交的《优质就业法案》草案中，拟禁止企业使用AI在无责任人监督下解雇员工，并允许员工质疑AI驱动的绩效评估。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "source_url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+    },
+    {
+      "title": "Nscale暂停西弗吉尼亚8GW数据中心项目",
+      "summary": "Nscale因难以获得项目融资，已开始对Monarch Compute Campus进行有序停工，项目预计暂时暂停并可能延续至2027年。",
+      "type": "compute",
+      "importance": "P2",
+      "source_published_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "title": "Conduct获1亿美元融资，估值达13.5亿美元",
+      "summary": "前Palantir高管创办的Conduct完成由Iconiq领投的1亿美元新融资，投后估值13.5亿美元，较六个月前A轮后估值增长4.5倍。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "title": "Black Forest Labs收购mimic robotics并成立机器人部门",
+      "summary": "Black Forest Labs收购苏黎世mimic robotics并成立机器人部门，超过60人加入，计划以开放权重、API和企业产品发布FLUX机器人控制模型。",
+      "type": "project",
+      "importance": "P2",
+      "source_published_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "source_url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "Meta将开源C++执行引擎Velox捐给Linux基金会，并计划成立由Google、IBM、微软、英伟达和Uber支持的Velox基金会。",
+      "source_published_date": "2026-12-10",
+      "event_date": "2026-12-10",
+      "source_url": "https://www.marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation/"
+    }
+  ],
+  "deals": []
+}
