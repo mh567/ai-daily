@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "start": "2026-12-11 18:00",
+    "end": "2026-12-12 18:00"
+  },
+  "headline": {
+    "title": "OpenAI发布GPT-6.3 Astra，付费用户额度提升至3倍",
+    "summary": "OpenAI推出面向高难度工作的新旗舰模型GPT-6.3 Astra，ChatGPT Plus、Pro和Business用户的使用额度提升至GPT-6.2 Astra的3倍，API标准与快速模式提速25%。",
+    "type": "model_release",
+    "importance": "P1",
+    "source_published_date": "2026-12-12",
+    "event_date": "2026-12-12",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  "news": [
+    {
+      "title": "英伟达向美众院提交正式证词，提议以硬件追踪对冲对华18个月禁令",
+      "summary": "黄仁勋12月11日向众议院情报委员会提交正式证词，称公司已用Fleet Intelligence跟踪逾10万块数据中心GPU，并提出资产保留模式，以回应拟冻结对华先进加速器出口18个月的立法。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "source_url": "https://eastasiabrief.com/trade-policy/nvidia-offers-hardware-tracking-counter-18-month-china-chip-2246"
+    },
+    {
+      "title": "Anthropic将自动化AI研究灾难风险上调至“不确定”",
+      "summary": "Anthropic更新风险报告称，内部Model 7基于观察到的进展越过预警阈值，将自动化AI研究的灾难风险从“低”上调至“不确定”，并推迟下一代旗舰模型预训练至明年1月。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "source_url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+    },
+    {
+      "title": "OpenAI据悉力争最早2027年初做好IPO准备",
+      "summary": "知情人士称，OpenAI已私下向IPO行业人士表示对2027年上半年上市持乐观态度，并力争最早2027年初做好准备；募资规模和目标估值尚未确定。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "source_url": "https://www.yicai.com/brief/103479455.html"
+    },
+    {
+      "title": "报道称OpenAI季度企业收入与广告收入低于内部目标",
+      "summary": "网易引述报道称，OpenAI第四季度企业产品收入低于内部目标42%，广告收入未达预期，公司仍在推进新一轮融资但融资与估值目标已下调。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "source_url": "https://www.163.com/dy/article/LDUOI64F05198CJN.html"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "奥尔特曼称OpenAI不再单独打造Codex、Sora式专用模型，将聚焦可驾驭多种任务的通用AI模型。",
+      "source_published_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "source_url": "https://news.qq.com/rain/a/20261212A07KY800"
+    },
+    {
+      "text": "Google SynthID Detector新增识别C2PA内容凭证，以标记更多AI生成或编辑媒体并展示制作背景。",
+      "source_published_date": "2026-12-12",
+      "event_date": "2026-12-12",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "text": "Zyphra开源Apache 2.0的ZAYA1.5-8B-Diffusion，8.8B总参数、1.3B激活参数，解码最高快2.1倍。",
+      "source_published_date": "2026-12-11",
+      "event_date": "2026-12-11",
+      "source_url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/"
+    }
+  ],
+  "deals": []
+}
