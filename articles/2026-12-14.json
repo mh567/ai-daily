@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13 18:00",
+    "end": "2026-12-14 18:00"
+  },
+  "headline": {
+    "title": "英伟达B300中国非官方市场报价升至270万美元",
+    "summary": "受美国2026年11月新增规则和五个潜在转口国出口限制影响，B300及H100、H200、Blackwell在中国更难获取；报道称B300非官方渠道报价升至270万美元。",
+    "type": "compute",
+    "importance": "P1",
+    "source_published_date": "2026-12-14",
+    "event_date": "2026-12-14",
+    "source_url": "https://www.digitaltoday.co.kr/en/view/138924/nvidia-b300-servers-trade-at-premium-in-china-black-market-prices-surge-amid-us-export-curbs"
+  },
+  "news": [
+    {
+      "title": "报道称百度疑似用约6144块禁售B300训练ERNIE",
+      "summary": "据12月14日报道，Tom's Hardware 称被删GitHub bug报告出现“768节点B30Z”，按每节点8卡推算约6,144块B300用于训练ERNIE；百度和英伟达未回应。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "source_url": "https://hub-assets-cache.baai.ac.cn/view/60648"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "微软Brad Smith敦促美国国会加快AI安全立法，警告安全风险可能削弱公众信任并阻碍创新。",
+      "source_published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "source_url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
+    },
+    {
+      "text": "AI Hulud 针对AI代理的活跃恶意活动正在扩散，HN讨论达98分/65条评论。",
+      "source_published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "source_url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+      "text": "阿里云百炼上线DeepSeek-V4.1-Flash-1017，支持1M上下文与384K最大输出，按tokens计费并区分忙闲时。",
+      "source_published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "source_url": "https://developer.aliyun.com/article/1798751"
+    },
+    {
+      "text": "OpenAI GPT-5.2 发布满一年后，API 仅保留 Thinking 与 Pro 两版，且均不向免费层开放。",
+      "source_published_date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "source_url": "https://www.digitaltoday.co.kr/en/view/138667/openai-gpt-5-2-streamlined-after-a-year-only-thinking-and-pro-remain"
+    }
+  ],
+  "deals": []
+}
