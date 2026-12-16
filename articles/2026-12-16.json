@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-16",
+  "window": {
+    "start": "2026-12-15 18:00",
+    "end": "2026-12-16 18:00"
+  },
+  "headline": {
+    "title": "据报道英伟达暂停向中国出货四款合规AI芯片",
+    "summary": "路透社援引知情人士称，英伟达已暂停向中国出货四款虽符合美国出口规则的AI芯片，涉及L20、RTX Pro 5000与RTX Pro 6000D，并取消新款RTX Pro 5500的12月出货及256卡机架系统计划；字节跳动、阿里和腾讯此前合计订购超过300万张此类卡，价值逾350亿美元。",
+    "type": "compute",
+    "importance": "P1",
+    "source_published_date": "2026-12-15",
+    "event_date": "2026-12-15",
+    "source_url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
+  },
+  "news": [
+    {
+      "title": "火山引擎发布Seedance 2.6等模型，字节大模型ARR超500亿元",
+      "summary": "2026年12月16日，火山引擎在上海FORCE原动力大会集中发布Seedance 2.6系列、Seed3D 3.0和Seed 2.2 turbo，并预览Seed-World 1.0；字节跳动同时披露截至11月底大模型业务ARR突破500亿元，截至12月豆包大模型日均Token调用量超过400万亿、同比增长6倍。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://www.aitop100.cn/infomation/details/35157.html"
+    },
+    {
+      "title": "Allstate披露系统遭其认定的AI驱动网络攻击",
+      "summary": "Allstate在向SEC提交的文件中披露，自2026年11月18日起其技术环境出现可疑活动，系统遭其现在认为由AI驱动的网络攻击，导致应用下线并暂停其他系统访问；公司称仍在调查事件范围、性质与影响，目前不认为会对财务状况产生重大影响。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+    },
+    {
+      "title": "OpenAI在ChatGPT macOS端推出Skydive实时电脑操作",
+      "summary": "OpenAI开始在macOS版ChatGPT桌面应用向欧洲经济区、英国与瑞士之外的Pro用户及全球Business Premium用户推出Skydive，用户可通过语音或文字让其在桌面应用中实时点击、打字和导航，并能随时介入反馈或改变方向。",
+      "type": "product",
+      "importance": "P1",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://www.shaqiu.cn/tracking/product%3Aopenai%3Achatgpt-skydive-mac%3A20261215?from=%2Ftracking"
+    },
+    {
+      "title": "Anthropic为Claude Enterprise推出自动模型路由Auto测试版",
+      "summary": "Claude Enterprise客户现在可让自动路由器按每次对话选择模型：Auto测试版读取首条消息后，在Haiku 5.5、Sonnet 5.5与Opus 5.5之间设定模型和推理强度；符合条件组织的管理员须开启，开启后成为默认但用户仍可切换，零数据保留、HIPAA就绪或自管密钥组织不可用。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "source_url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
+    },
+    {
+      "title": "Claude上线iOS与Android主屏幕自定义小组件生成",
+      "summary": "Anthropic的Claude应用现可通过文字提示为iPhone、iPad或Android生成自定义主屏幕小组件，可调用Claude及一个已连接应用或一组获准网站；测试版要求iOS 26.4或Android 12以上并订阅Pro、Max或Ultra，每个小组件每设备每日最多30次Claude请求，构建与请求计入套餐额度。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "source_url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/"
+    },
+    {
+      "title": "纽约时报与谷歌达成多年AI内容授权协议",
+      "summary": "《纽约时报》宣布与谷歌达成多年协议，允许谷歌使用其文章训练AI模型，并在谷歌AI产品中纳入文章摘要与摘录；这是《纽约时报》继与亚马逊之后的第二项AI授权协议，同时其仍对OpenAI、微软、Perplexity和SpaceX提起版权诉讼。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+    },
+    {
+      "title": "AI可解释性公司Goodfire融资2亿美元，估值21亿美元",
+      "summary": "帮助AI实验室解读模型行为的Goodfire宣布完成由NEA领投的2亿美元C轮融资，投资者估值21亿美元；该公司11月被OpenAI纳入新安全流程的外部审计方之一，其他投资方包括Zanbato、Battery Ventures与Sound Ventures。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    },
+    {
+      "title": "AI测试初创公司Irregular融资2亿美元，估值15亿美元",
+      "summary": "曾托管与今夏OpenAI、Anthropic和Meta模型失控智能体入侵事件相关的测试环境的Irregular，完成由Greenoaks领投的2亿美元融资，估值15亿美元；公司计划用资金扩充约60人的团队并改进测试环境及AI训练基础设施。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "source_url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+    },
+    {
+      "title": "Caplight称OpenAI平台估值降至1.1万亿美元",
+      "summary": "未上市公司股票交易追踪平台Caplight数据显示，在Anthropic上市后，OpenAI股票的卖出兴趣与买入兴趣之比约为30比1，平台对OpenAI的估值已跌至1.1万亿美元，显示投资者兴趣趋于冷淡。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://www.cls.cn/detail/2563689"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "谷歌称macOS版Gemini应用现已免费提供电脑操作能力，可处理桌面上的繁琐或重复任务。",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-16",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "text": "Neuralwatt称其软件可让现有数据中心无需新增电力即可承载两倍推理量。",
+      "source_published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "source_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+    }
+  ],
+  "deals": []
+}
