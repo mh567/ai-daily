@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-18",
+  "window": {
+    "start": "2026-12-17 18:00",
+    "end": "2026-12-18 18:00"
+  },
+  "headline": {
+    "title": "美参议院就英伟达AI芯片流向中国质询商务部长卢特尼克",
+    "summary": "美国商务部长卢特尼克周四在参议院银行委员会作证，国会正调查英伟达丑闻及先进AI芯片被转运至中国等问题，议员要求回答何时获悉相关情况。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2026-12-17",
+    "event_date": "2026-12-17",
+    "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  "news": [
+    {
+      "title": "Mistral发布Nano与Flash 5两款开放权重模型",
+      "summary": "法国Mistral发布Mistral Nano与Mistral Flash 5两款开放权重模型，称Flash 5智能水平与DeepSeek V4.1 Flash相当，但尚不及Kimi K3.1；其422B参数仅为Kimi的七分之一。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "title": "清华研究者称借助GPT-6.3 Astra提出椭圆曲线密码理论攻击",
+      "summary": "清华研究者Kaiyi Zhang称用GPT-6.3 Astra在Codex中提出针对椭圆曲线密码的理论攻击；他称该方法仍太慢、在256位曲线上不优于现有方法，且预印本多由AI生成、尚未被完整核验。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "source_url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/"
+    },
+    {
+      "title": "Transluce报告呼吁向外部评估者开放聊天机器人实际产品界面",
+      "summary": "非营利研究实验室Transluce发布报告称，外部评估者需要自动化访问消费者实际使用的产品界面，才能判断聊天机器人是否加剧心理健康危机与成瘾或挤占人际互动。",
+      "type": "policy",
+      "importance": "P2",
+      "source_published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
+    },
+    {
+      "title": "无问芯穹开源EvoInf社区及三大Agent项目",
+      "summary": "无问芯穹发布以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源EvoKernel、EvoInfer与EvoEngine；公司称首日完成昇腾、沐曦、海光、摩尔线程适配，GLM-5.3-Flash单并发端到端加速2.2–4.2倍。",
+      "type": "opensource",
+      "importance": "P2",
+      "source_published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.qbitai.com/2026/12/517805.html"
+    },
+    {
+      "title": "擎羽科技开放36B具身视觉语言模型Fi-1-Preview API",
+      "summary": "擎羽科技开放36B具身视觉语言模型Fi-1-Preview API，申请获批后可免费使用；团队称其在LIBERO-Pro 2.0抗扰动评测综合得分86.5%、位列全球模型榜首。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "source_url": "https://www.qbitai.com/2026/12/517829.html"
+    },
+    {
+      "title": "Micron第一财季盈利与营收超预期",
+      "summary": "Micron第一财季盈利和营收超分析师预期，营收增至上年同期四倍以上；这家美国高带宽内存厂商宣布与苹果的新协议，并计划在爱达荷、纽约和弗吉尼亚投资逾2500亿美元扩产研发。",
+      "type": "compute",
+      "importance": "P2",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "TechCrunch报道，驱动Meta Muse语音交互的同一模型现已向开发者开放。",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+    },
+    {
+      "text": "OpenAI招聘专注散户的投资者关系岗位，为预计2027年进行的IPO做准备。",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+    },
+    {
+      "text": "Physical Intelligence发布π1机器人基础模型，称内部测试任务时长已增至接近七分钟。",
+      "source_published_date": "2026-12-17",
+      "event_date": "2026-12-17",
+      "source_url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/"
+    },
+    {
+      "text": "智谱港股12月18日盘中涨超6%，市场对GLM-5.5发布的预期升温。",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://stock.10jqka.com.cn/hks//20261218/c683022809.shtml"
+    }
+  ],
+  "deals": [
+    {
+      "title": "DeepSeek API闲时deepseek-flash五折",
+      "summary": "调用DeepSeek API的deepseek-flash时，闲时按峰值价五折计费，覆盖缓存命中输入、缓存未命中输入和输出。使用模型名deepseek-flash的DeepSeek API调用可适用该闲时费率。闲时覆盖页面所列峰值时段之外的全部时间，包括周末与中国法定节假日；官方页未列明活动到期日。",
+      "tag": "API折扣",
+      "source_published_date": "2026-12-15",
+      "event_date": "2026-12-15",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    }
+  ]
+}
