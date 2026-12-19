@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "start": "2026-12-18 18:00",
+    "end": "2026-12-19 18:00"
+  },
+  "headline": {
+    "title": "美商务部将47家公司列入贸易黑名单，含Megaspeed印尼业务",
+    "summary": "美国商务部周五表示，以国家安全为由将47家公司加入贸易黑名单，其中包括Megaspeed的印尼业务；此举发生在商务部长卢特尼克就先进英伟达芯片流向中国问题出席参议院听证会次日。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2026-12-19",
+    "event_date": "2026-12-19",
+    "source_url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  "news": [
+    {
+      "title": "英伟达要求云服务商上报出口违规，合规检查或延迟部分芯片出货",
+      "summary": "据CNBC看到的文件，英伟达正要求云服务商报告已知或疑似违反出口管制的行为；两名知情人士称，新增合规检查预计将延迟部分英伟达芯片出货。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    },
+    {
+      "title": "美FTC与DOJ：同时收购人才和技术的“反向收购雇佣”须申报",
+      "summary": "美国联邦贸易委员会和司法部发布政策声明称，同时涉及人才与技术转让的“反向收购雇佣”交易仍须按反垄断法申报，未按要求申报可能面临法律行动。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "title": "Anthropic收涨12%，市值首次收于2万亿美元以上",
+      "summary": "Anthropic周五收涨12%，市值首次超过2万亿美元；公司此前在11月以1.8万亿美元市值完成纪录性IPO，并预计周一加入纳斯达克100指数。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+    },
+    {
+      "title": "OpenAI推出可理解视频的GPT-Live-1.2，并在部分付费档设为默认",
+      "summary": "OpenAI发布全双工模型GPT-Live-1.2，可通过手机摄像头理解实时视频并共享屏幕；该模型成为Plus、Pro、Business和Enterprise语音模式默认，Free与Go用户则使用Quip版本。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "title": "Google发布Gemini Helium，称部分编程任务成本可降20%-30%",
+      "summary": "Google周五发布Gemini Helium模型，称可将部分编程任务成本降低20%至30%，定位于修复漏洞及处理多步骤办公任务的工作型模型。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+    },
+    {
+      "title": "微软将产品抗量子加密目标提前至2027年底",
+      "summary": "微软将其产品与服务抵御量子计算加密攻击的目标从2029年提前至2027年底；此前NSA因AI实验室披露可能威胁现有系统的发现，建议厂商加快采用后量子密码。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+    },
+    {
+      "title": "Cloudflare推出Search for Agents，向AI代理开放站点搜索端点",
+      "summary": "Cloudflare推出Search for Agents，在网站域名下提供/.well-known/search端点，返回带相关性评分的Markdown片段而非生成答案，使AI代理无需逐页爬取；功能在所有套餐中处于测试阶段。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article"
+    },
+    {
+      "title": "Perplexity推出模型无关的编程代理套件Perplexity for Engineering",
+      "summary": "Perplexity发布面向工程的编程代理套件，可在用户环境中编写和测试代码，并允许混用Anthropic、OpenAI、Google、xAI及开放权重模型分别规划、编写和审查代码。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+    },
+    {
+      "title": "OpenAI把Skydive语音控制带到Windows，限时向Plus等档位开放",
+      "summary": "OpenAI宣布Skydive语音控制模式已从macOS扩展到Windows版ChatGPT桌面应用；该功能最初面向Pro和Business Premium，至1月2日前Plus和Business Standard订阅者可每周免费试用一小时。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    }
+  ],
+  "briefs": [],
+  "deals": []
+}
