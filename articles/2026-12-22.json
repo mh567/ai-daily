@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-22",
+  "window": {
+    "start": "2026-12-21 18:00",
+    "end": "2026-12-22 18:00"
+  },
+  "headline": {
+    "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6",
+    "summary": "Anthropic推出Claude Opus 5.6和Sonnet 5.6，二者维持每百万输入/输出4/20美元和2/10美元的API价格，并称在代理编程、法律分析、医疗和机器人等基准上改善，同时把付费档假日用量上限翻倍。",
+    "type": "model_release",
+    "importance": "P1",
+    "source_published_date": "2026-12-22",
+    "event_date": "2026-12-22",
+    "source_url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+  },
+  "news": [
+    {
+      "title": "OpenAI推出Voyager项目，限邀预览GPT-Ada",
+      "summary": "OpenAI宣布Voyager项目，向公司和研究者提供尚未广泛开放的先进AI能力，并通过OpenAI及云伙伴向精选可信企业限量邀请预览新模型GPT-Ada。",
+      "type": "project",
+      "importance": "P1",
+      "source_published_date": "2026-12-21",
+      "event_date": "2026-12-21",
+      "source_url": "https://openai.com/research/index/"
+    },
+    {
+      "title": "众议院通过AI芯片出口管制法案并送交特朗普",
+      "summary": "在参议院周日推进后，美国众议院周一通过一揽子先进AI芯片出口管制提案并送交总统特朗普，旨在限制中国获取相关技术。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "title": "MiniMax与四家国产EDA企业达成芯片设计合作",
+      "summary": "MiniMax宣布与华大九天、概伦电子、鸿芯微纳、芯和半导体及国家集成电路设计自动化技术创新中心战略合作，覆盖芯片设计智能体、模拟与数字芯片设计及先进封装；其M4在Razavi-Bench得94.3分。",
+      "type": "project",
+      "importance": "P1",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://news.platform.elebank.com/flash/1008000918/minimax-signs-deals-with-multiple-eda-companies-reveals-new-advances?level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1008000918%22%7D"
+    },
+    {
+      "title": "Kimi发布K3.2 Flash，提供100万上下文并适配国产芯片",
+      "summary": "Kimi发布首个Flash模型K3.2 Flash，具有100万token上下文并原生支持图片和视频输入，已在Kimi Work、Kimi Code、Kimi.com和Kimi应用上线；公司称其已适配包括华为昇腾950DT和平头哥真武M890在内的多种芯片，API与权重将在未来数周开放。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "SAP就收购业务规划软件初创公司Pigment进入排他谈判，条款未披露，一名知情人士称价格为30亿美元。",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+    },
+    {
+      "text": "Claude Code更新使/model选择在项目固定其他模型时也能跨重启保留，并修复Bedrock在Opus 4.7禁用思考时请求报400等问题。",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://code.claude.com/docs/en/changelog#2.1.337#54"
+    }
+  ],
+  "deals": [
+    {
+      "title": "DeepSeek V4.1 Flash非高峰五折",
+      "summary": "在非高峰时段调用DeepSeek-V4.1-Flash，按高峰费率五折计费，输入、输出和缓存命中均适用。适用于deepseek-flash模型名下的API调用，该名称现由DeepSeek-V4.1-Flash-1214提供服务。非高峰费率为高峰费率的一半；高峰时段为周一至周五UTC 01:00–04:00和06:00–10:00（不含中国法定节假日），其余时段及周末、中国法定节假日全时段为非高峰。",
+      "tag": "API折扣",
+      "source_published_date": "2026-12-18",
+      "event_date": "2026-12-18",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    }
+  ]
+}
