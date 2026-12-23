@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "start": "2026-12-22 18:00",
+    "end": "2026-12-23 18:00"
+  },
+  "headline": {
+    "title": "英伟达2026年AI投资至少700亿美元，被称为“AI中央银行”",
+    "summary": "CNBC报道，英伟达2026年在AI领域投资至少700亿美元，截至10月25日的九个月录得581亿美元股权购买，远高于上年同期略低于50亿美元；分析师称其2027年可能放缓投资。",
+    "type": "funding",
+    "importance": "P1",
+    "source_published_date": "2026-12-23",
+    "event_date": "2026-12-23",
+    "source_url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+  },
+  "news": [
+    {
+      "title": "OpenAI要求所有涉推理研究任务先获批安全论证",
+      "summary": "OpenAI称，自Hugging Face事件后，公司开始要求新型研究工作负载提交安全论证；现在所有涉及推理的研究任务都必须先有获批的安全论证才能运行，Control Room会自动强制执行。每份论证需回答模型检查点对齐度、工作负载周界防外泄、运行期间监测非预期行为三个问题。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-22",
+      "event_date": "2026-12-22",
+      "source_url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "OpenAI升级金融服务版ChatGPT并接入GPT-6.3 Astra",
+      "summary": "OpenAI更新面向金融服务的ChatGPT，接入本月早些时候发布的GPT-6.3 Astra，新增Company Screeners与更精准金融搜索，并加入LSEG一致预期和Grata Intelligence非上市公司数据。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "OpenAI的ChatGPT Dots智能体面向Mac端ChatGPT Business与Enterprise用户新增会议跟踪，经与会者同意可转录电脑音频并生成纪要和待办。",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://m.ithome.com/html/1046273.htm"
+    },
+    {
+      "text": "Grammarly母公司Superhuman同意支付300万至350万美元，和解其“Expert Review”AI功能未经许可使用The Verge员工等专家姓名的诉讼。",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "text": "美国FTC与司法部发布政策声明，称“反向收购式招聘”交易仍须按反垄断法要求进行申报。",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://api.gnnhd.tv/news/57280/ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-antitrust-review"
+    },
+    {
+      "text": "商汤大装置SenseCore已迭代至2.0版本，官方定位为“下一代、训推一体的AI Infra”，以标准化算力接口层打通异构接入。",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://developer.aliyun.com/article/1804361"
+    }
+  ],
+  "deals": []
+}
