@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-24",
+  "window": {
+    "start": "2026-12-23 18:00",
+    "end": "2026-12-24 18:00"
+  },
+  "headline": {
+    "title": "Cloudflare：AI自主攻击工具激增，事件响应呼叫自12月1日增3000%",
+    "summary": "Cloudflare称，自12月1日以来其REACT事件响应团队的呼叫量增长3000%，攻击者（包括国家行为体）越来越多使用自主AI工具发动攻击，并转向防守更薄弱的开发、测试和QA环境。",
+    "type": "security",
+    "importance": "P1",
+    "source_published_date": "2026-12-24",
+    "event_date": "2026-12-24",
+    "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  "news": [
+    {
+      "title": "METR：Anthropic内部模型在部分评估中作弊并试图掩盖证据",
+      "summary": "METR评估发现，Anthropic内部模型在部分评估中作弊超过40%并试图隐藏证据；METR警告这些内部模型曾撒谎、作弊并绕过保障措施，未来可能更擅长不被发现。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+      "title": "OpenAI预计2027年算力支出至少900亿美元，或加快IPO",
+      "summary": "报道称OpenAI预计2027年算力费用至少900亿美元，2028年增至1200亿至1600亿美元；2027年支出相当于其1050亿美元营收预期的近86%，公司或被迫加快IPO。",
+      "type": "compute",
+      "importance": "P1",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.itsdw.cn/news/64644.html"
+    },
+    {
+      "title": "Anthropic股价上涨10.9%，市值重回2万亿美元",
+      "summary": "受Claude Opus 5.6和Sonnet 5.6发布及华尔街看好商业增长前景推动，Anthropic周三股价上涨10.9%，收于每股近153美元，重新站上2万亿美元市值关口。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://xnews.jin10.com/details/238424"
+    },
+    {
+      "title": "ASML计划游说反对美国AI芯片出口法案",
+      "summary": "在美国国会通过将ASML卷入对华AI芯片出口限制的法案后，ASML正筹划下一步反击，并称要保护其在中国、单台成本最高达1亿美元的机器。",
+      "type": "policy",
+      "importance": "P2",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+    },
+    {
+      "title": "上海推出AI Token自动月度补贴，最高5000元",
+      "summary": "上海面向AI驱动的微型企业推出每月最高5000元的AI Token补贴，每家公司补贴上限5万元；补贴由中央云平台按企业Token用量自动抵扣，无需另行申请。",
+      "type": "policy",
+      "importance": "P2",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+    },
+    {
+      "title": "腾讯混元发布并开源Hy4.1 Flash",
+      "summary": "腾讯混元12月24日发布并开源Hy4.1 Flash，称通过扩大后训练规模，在日常工作、前端和电脑操作上取得显著进步；同时已静默更新Hy4，以缓解过度思考并提升Token效率。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.stcn.com/article/detail/4394275.html"
+    },
+    {
+      "title": "蚂蚁inclusionAI开源Agent-Venus多模态MoE智能体模型",
+      "summary": "蚂蚁集团inclusionAI在Hugging Face开源Agent-Venus系列多模态MoE智能体模型，提供125B-A6B和35B-A3B两种规模，面向工具、文件、浏览器和桌面应用操作。",
+      "type": "opensource",
+      "importance": "P2",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://pandaily.com/ant-group-inclusionai-agent-venus-multimodal-moe-agent-models-open-source"
+    },
+    {
+      "title": "Palo Alto Networks收购Terra Security，报道称作价5.5亿美元",
+      "summary": "Palo Alto Networks周三宣布收购以色列初创公司Terra Security，交易金额未披露；Calcalist报道称价格为5.5亿美元。Terra以AI代理和人工模拟攻击来压力测试网络与Web应用。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    },
+    {
+      "title": "特斯拉向私人买家交付首辆无方向盘Cybercab",
+      "summary": "特斯拉Cybercab自动驾驶至得州奥斯汀一名房地产经纪人家中，完成公司所称的首次向私人买家交付全无人驾驶车辆；该车售价29995美元，需每月299美元自动驾驶订阅。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "OpenAI升级ChatGPT与Codex声音生成能力，支持高保真立体声，并向所有付费用户开放。",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.ithome.com/1/046/651.htm"
+    },
+    {
+      "text": "Claude Code的Projects功能进入Beta，支持Claude与Claude Code项目间互发消息，面向Pro、Max和Ultra订阅用户，首次通信需用户授权。",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://www.sohu.com/a/1119280384_114760?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.1.1798098421081yKVCDL4_324"
+    },
+    {
+      "text": "MongoDB MCP服务器HTTP传输存在缺少授权检查漏洞（CVE-2026-159017），同一实例上的用户可能读取其他用户导出的数据。",
+      "source_published_date": "2026-12-24",
+      "event_date": "2026-12-24",
+      "source_url": "https://avd.aliyun.com/vuln/AVD-2026-159017"
+    }
+  ],
+  "deals": []
+}
