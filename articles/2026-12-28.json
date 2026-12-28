@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-28",
+  "window": {
+    "start": "2026-12-27 18:00",
+    "end": "2026-12-28 18:00"
+  },
+  "headline": {
+    "title": "OpenAI称AI已证明强BSD猜想，拟议证明仍待独立验证",
+    "summary": "OpenAI称其AI已证明数学千禧年难题BSD猜想的更强形式，距12月19日提出弱形式证明仅数天；报道指出，两项拟议证明仍需独立审查和验证。",
+    "type": "project",
+    "importance": "P1",
+    "source_published_date": "2026-12-27",
+    "event_date": "2026-12-27",
+    "source_url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+  },
+  "news": [
+    {
+      "title": "谷歌限制Gemini 4 Carbon与Neon的密码学相关能力",
+      "summary": "Google DeepMind为最新模型Gemini 4 Carbon和Neon设置新护栏，禁止利用其破解广泛使用密码、削弱密码学依赖的计算困难性假设，或以影响密码安全的方式缩小计算复杂性类别差距；常规数理科研、证明生成与检查、密码学教学及PQC迁移照旧支持。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://www.qbitai.com/2026/12/519945.html"
+    },
+    {
+      "title": "据报道软银无限期暂停SB Energy IPO，OpenAI星际之门俄亥俄项目承压",
+      "summary": "据报道，软银已无限期暂停SB Energy的IPO，并制定俄亥俄项目可能数年延误的预案；该园区是OpenAI“星际之门”核心，首期仍有望2028年投运。英伟达部分投资及最高30亿美元信贷额度与IPO挂钩，部分租约关键融资节点最早2027年到期。",
+      "type": "compute",
+      "importance": "P1",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://eu.36kr.com/zh/p/4131080729257473"
+    },
+    {
+      "title": "报道称OpenAI目标2027年上半年上市，1.25万亿美元估值融资遇冷",
+      "summary": "12月28日据英国《金融时报》报道，OpenAI目前目标2027年上半年上市；正在进行的融资估值为1.25万亿美元，多数投资人望而却步。报道并称其第四季度收入进度落后内部目标，上一季度现金消耗135亿美元。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://www.163.com/dy/article/LF874TG405198NMR.html"
+    },
+    {
+      "title": "OpenAI发布GPT-6.2 Cyber，仅通过Daybreak提供漏洞利用与修复能力",
+      "summary": "OpenAI发布专用模型GPT-6.2 Cyber，称其用于查找漏洞利用、修复相关漏洞并验证补丁；该模型不面向普通用户，仅通过Daybreak提供。报道称其在ExploitBench Plus的代码执行成功率为82.7%，高于Gemini Titanium的63.5%。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://hi-tech.mail.ru/news/164743-openai-vypustila-ii-model-gpt-cyber-ona-oboshla-gemini-titanium/?utm_partner_id=%2525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525E2%252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252580%2525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525A6"
+    },
+    {
+      "title": "Anthropic上市五周仍无投资级信用评级，据报寻求170亿美元芯片融资",
+      "summary": "Anthropic通过IPO获得约916亿美元总募资，但上市五周后仍无投资级信用评级；据报其正寻求约170亿美元融资购买Nvidia芯片。报道指其6月获Kroll的BB+发行人评级，较投资级低一档。",
+      "type": "funding",
+      "importance": "P2",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://finance.yahoo.com/technology/ai/articles/five-weeks-ipo-anthropic-still-002016729.html"
+    },
+    {
+      "title": "新加坡起诉前Nvidia客户Megaspeed，涉1.6184亿美元服务器转移",
+      "summary": "新加坡对前Nvidia客户Megaspeed提出两项指控，指其共谋转移576台Nvidia服务器，价值约1.6184亿美元，并称相关资产涉嫌为欺诈所得。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+      "title": "报告称Claude桌面端设备检查采集136项字段并执行153次原生查询",
+      "summary": "GitHub分析报告称，Claude桌面端在1p账号登录模式下运行umber-finch设备检查，采集硬件、显示、固件、语言时区、电源/锁屏、调试状态、TLS根异常、硬件密钥证明及5秒键鼠计数等，并执行153次原生查询生成136字段报告；服务端使用与保存方式仍未知。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
+    },
+    {
+      "title": "谷歌开始在Gemini网页版合并对话与任务执行模式",
+      "summary": "Google开始在Gemini网页版合并对话与任务执行两种模式，让助手自动判断并处理用户请求，无需手动切换；用户仍可在Gemini设置中手动选择使用模式，并可选择模型及思考等级。",
+      "type": "product",
+      "importance": "P2",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://msdrnews.com/134297/%d8%ac%d9%88%d8%ac%d9%84-%d8%aa%d8%af%d9%85%d8%ac-%d8%a7%d9%84%d9%85%d8%ad%d8%a7%d8%af%d8%ab%d8%a7%d8%aa-%d9%88%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d8%a7%d9%84%d9%85%d9%87%d8%a7%d9%85-%d8%af%d8%a7%d8%ae%d9%84-gemini"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "ITmedia称Claude Enterprise的模型与认证码搜索设置将于2027年1月5日自动变更，企业信息系统部门需确认Opus 5.6与Sonnet 5.6等新模型配置。",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/"
+    },
+    {
+      "text": "火山引擎文档显示，豆包语音识别模型2.5（Seed-ASR 2.5）在2.0基础上增强方言与多语种支持，并新增智能转写和Skill配置。",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh#2"
+    }
+  ],
+  "deals": [
+    {
+      "title": "美国与加拿大在校大学生可领100美元Codex额度",
+      "summary": "完成SheerID学生验证后，符合条件的大学生可获2,500 Codex积分（等同100美元），用于在ChatGPT套餐额度之外延长Codex使用，每位学生限领一次。领取者须为在美国或加拿大就读学位授予大学的在读学生，领取时居住在美国或加拿大，并通过SheerID完成学生身份验证，每位学生限领一次。积分可在Codex使用，授予日起12个月后过期；若用户在日本且授予日在2026年11月13日之后，则为授予日起180天后过期。",
+      "tag": "学生额度",
+      "source_published_date": "2026-12-23",
+      "event_date": "2026-12-23",
+      "source_url": "https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service"
+    },
+    {
+      "title": "Google Vids限时免费生成最多25条AI视频",
+      "summary": "活动期间，个人Google或Google Workspace账号用户可在Google Vids免费生成最多25条AI视频，使用Omni 2.1 Flash与Lyria 3.5模型，较原每月4条额度提升。凡持有个人Google账号或Google Workspace账号者均可参加。活动至2027年1月31日止，需在此之前通过vids.new开始创建。",
+      "tag": "视频生成",
+      "source_published_date": "2026-12-16",
+      "event_date": "2026-12-26",
+      "source_url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/"
+    }
+  ]
+}
