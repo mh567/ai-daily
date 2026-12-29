@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "window": {
+    "start": "2026-12-28 18:00",
+    "end": "2026-12-29 18:00"
+  },
+  "headline": {
+    "title": "报道称OpenAI年化营收停滞在约500亿美元，企业业务较内部目标落后42%",
+    "summary": "据英国《金融时报》报道，截至11月底OpenAI年化营收仍停滞在约500亿美元，较第四季度内部预期低近20%；企业级业务较内部季度目标落后42%，新兴广告业务也未达预期，最近一个季度现金消耗为135亿美元。",
+    "type": "funding",
+    "importance": "P1",
+    "source_published_date": "2026-12-29",
+    "event_date": "2026-12-29",
+    "source_url": "https://www.sohu.com/a/1121257960_177992?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.12.1798529462177BkHRRTY_7746"
+  },
+  "news": [
+    {
+      "title": "Sand.ai开源旗舰视频模型MAGI-2，开放权重与推理代码",
+      "summary": "Sand.ai正式开源其旗舰视频生成模型MAGI-2，向全球开发者开放基础模型权重及推理代码。该模型拥有4820亿参数，支持文生视频、首帧图生视频及图片、视频、音频参考生成，可直接输出540P或720P有声视频。",
+      "type": "opensource",
+      "importance": "P1",
+      "source_published_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "source_url": "https://www.qbitai.com/2026/12/520025.html"
+    },
+    {
+      "title": "谷歌将自2027年1月起禁止未获许可AI代理访问Ad Manager",
+      "summary": "Google Ad Manager团队称，自2027年1月起，AI代理和自主浏览器须获得谷歌明确许可才能访问Ad Manager，相关政策还覆盖Display & Video 360等广告平台；最新澄清称Google Ads不在此次禁令之列，但其条款仍有类似限制。",
+      "type": "policy",
+      "importance": "P2",
+      "source_published_date": "2026-12-28",
+      "event_date": "2026-12-28",
+      "source_url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    },
+    {
+      "title": "Anthropic移除Claude Desktop欺诈检测测试并删除所收集信息",
+      "summary": "Anthropic更新称，已从Claude Desktop移除一项覆盖不到10%的Free、Pro、Max和Ultra账户的欺诈预防测试，Team与Enterprise账户未运行该测试；公司称测试未读取聊天、文档或输入内容，正在删除所收集信息，并已对所有用户关闭测试。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "title": "蚂蚁inclusionAI开源Agent-Venus，35B版OSWorld-Verified得83.1分",
+      "summary": "蚂蚁集团inclusionAI团队开源Agent-Venus智能体模型家族的两个强化学习版本（125B A6B与35B），采用Apache 2.0许可证并在Hugging Face发布权重；35B版在OSWorld-Verified电脑操作基准取得83.1分，与125B版仅差2.8分。",
+      "type": "opensource",
+      "importance": "P2",
+      "source_published_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "source_url": "https://alishangtian.com/article/user-40c598fc0e"
+    }
+  ],
+  "briefs": [],
+  "deals": []
+}
