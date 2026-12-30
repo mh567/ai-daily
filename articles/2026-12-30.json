@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "start": "2026-12-29 18:00",
+    "end": "2026-12-30 18:00"
+  },
+  "headline": {
+    "title": "谷歌称Gemini模型代码在云测试环境遭窃",
+    "summary": "Alphabet在SEC文件中称，一名攻击者于12月24日至25日利用员工凭证漏洞进入Gemini云测试环境，取得Gemini 4 Hydrogen与Gemini 4 Carbon部分版本代码；谷歌称安全团队已阻断攻击，且未发现篡改、内部人员参与或未授权数据访问。",
+    "type": "security",
+    "importance": "P1",
+    "source_published_date": "2026-12-30",
+    "event_date": "2026-12-30",
+    "source_url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  "news": [
+    {
+      "title": "OpenAI上季烧现金135亿美元且Q4未达内部目标",
+      "summary": "据《金融时报》报道，OpenAI收入增长放缓、上一季度消耗现金135亿美元，第四季度业绩未达内部目标；公司到2030年累计承诺支出达6000亿美元。",
+      "type": "funding",
+      "importance": "P1",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.fool.com/investing/2026/12/30/openai-burned-13-billion-last-quarter-and-missed-its-targets-here-s-what-it-means-for-anthropic-in-2027/?.tsrc=rss&utm_source=screenerhero&utm_medium=news-page&utm_campaign=outbound"
+    },
+    {
+      "title": "Oracle安排157亿美元融资采购OpenAI定制芯片",
+      "summary": "The Information援引知情人士称，Oracle可从Broadcom借款最高157亿美元，用于购买OpenAI定制Jalapeño芯片并租给OpenAI；双方在监管文件中披露了相匹配的融资条款，Oracle可按固定5.5%利率提款至2029年3月。",
+      "type": "compute",
+      "importance": "P1",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2通用机器人基座模型",
+      "summary": "小米12月30日发布Xiaomi-Robotics-2，可在未见环境中凭自然语言完成200+开放任务；官方称在小米汽车工厂两台机器人连续20小时折叠3294个料箱，RoboCasa365平均任务成功率69.2%，位列Non-agentic组第一。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+      "title": "阿里发布Qwen-Audio-4系列三款语音模型",
+      "summary": "阿里12月30日发布Qwen-Audio-4-Live、TTS与ASR三款模型，称TTS登顶Artificial Analysis语音合成榜，ASR支持153种语言，Live主打原生全双工实时交互，三款均通过千问AI平台提供API。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.pingwest.com/w/321337"
+    },
+    {
+      "title": "月之暗面发布首款Flash模型Kimi K3.2 Flash",
+      "summary": "月之暗面12月30日发布K3.2 Flash，支持100万token上下文及原生图片、视频输入；国内API定价每百万token输入2元、输出8元，缓存命中输入0.04元，产品端12至24小时内全量上线。",
+      "type": "model_release",
+      "importance": "P2",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://w.geekpark.net/news/376140#comment"
+    },
+    {
+      "title": "Anthropic为Claude设备检查测试道歉并确认移动端类似检查",
+      "summary": "在12月15日至27日Claude Desktop“Umber Finch”测试引发争议后，Anthropic公开道歉并称将删除所收集数据（法律要求保留的有限情形除外）；公司还确认Claude移动应用运行了类似检查。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2026-12-29",
+      "event_date": "2026-12-29",
+      "source_url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "月之暗面发布Kimi生命科学套件，并称其实验室排错能力反超Claude Opus 5.5。",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://m.ithome.com/html/1049575.htm"
+    },
+    {
+      "text": "谷歌在Google应用17.88.13.sa.arm64版测试端侧离线对话，界面将Gemma 4列为可下载的离线AI模型。",
+      "source_published_date": "2026-12-30",
+      "event_date": "2026-12-30",
+      "source_url": "https://www.pingwest.com/w/321329"
+    }
+  ],
+  "deals": []
+}
