@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "window": {
+    "start": "2026-12-31 18:00",
+    "end": "2027-01-01 18:00"
+  },
+  "headline": {
+    "title": "SpaceX AI推出Grok 5 Beta，向部分用户开放测试",
+    "summary": "SpaceX AI于12月31日（北京时间1月1日凌晨）推出Grok 5 Beta并向部分用户开放测试。该模型面向编程、工程设计和知识工作，官方称其在特斯拉软件工程测试和SpaceX火箭制导、导航与控制测试中的得分分别为85.3%和94.8%；第三方评测中智能指数由Grok 4.7的34分升至60分。",
+    "type": "model_release",
+    "importance": "P1",
+    "source_published_date": "2027-01-01",
+    "event_date": "2027-01-01",
+    "source_url": "https://news.qq.com/rain/a/20270101A06POC00"
+  },
+  "news": [
+    {
+      "title": "ChatGPT桌面版被曝在隐私控制开启时上传本地Git代码，OpenAI随后发布补丁",
+      "summary": "安全公司Mooth发现，ChatGPT Desktop在处理Git仓库时会把未提交源码及未忽略本地文件发送至OpenAI分析端点，每轮最多约1 MiB，即使用户启用应用的两项核心隐私控制仍会发生；OpenAI随后发布补丁。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "source_url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+    }
+  ],
+  "briefs": [],
+  "deals": []
+}
