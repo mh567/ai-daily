@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-02",
+  "window": {
+    "start": "2027-01-01 18:00",
+    "end": "2027-01-02 18:00"
+  },
+  "headline": {
+    "title": "美国AI芯片出口新规未经总统签署于1月2日成法",
+    "summary": "美国新的AI芯片对华出口限制在没有总统签署的情况下于1月2日成为法律，要求商务部拒绝向中国、香港、澳门及部分武器禁运地区出口“受限”芯片；总处理性能达到21000或DRAM带宽达到6500GB/s即属受限，第二类芯片对中国和澳门的合计出货上限还被设为对美客户出货量的50%。",
+    "type": "policy",
+    "importance": "P1",
+    "source_published_date": "2027-01-02",
+    "event_date": "2027-01-02",
+    "source_url": "https://arabhardware.net/en/news/us-chip-export-act-becomes-law"
+  },
+  "news": [
+    {
+      "title": "纽约RAISE法案与伊利诺伊AI事故披露新规1月1日生效",
+      "summary": "纽约州《负责任人工智能安全与教育法案》（RAISE）以及伊利诺伊州要求AI实验室更快披露安全事件的新规于1月1日生效，Anthropic、谷歌、Meta、微软、OpenAI和SpaceX六家主要公司已在纽约州注册并将接受该法监管。",
+      "type": "policy",
+      "importance": "P1",
+      "source_published_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "source_url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+    },
+    {
+      "title": "Anthropic承认Claude聊天标题与位置数据被误传至Sift",
+      "summary": "Anthropic在支持文章中承认，其“最近发现”Claude的聊天、项目和工件标题被“无意”发送给反欺诈供应商Sift，有限情况下还共享了移动位置数据；受影响范围包括2024年6月至2026年12月的Claude网页端和桌面端所有套餐用户，公司称正在修复并让Sift删除相关数据。",
+      "type": "security",
+      "importance": "P1",
+      "source_published_date": "2027-01-02",
+      "event_date": "2027-01-02",
+      "source_url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+    },
+    {
+      "title": "River AI发布2.66万亿参数开放权重模型River-1-Base",
+      "summary": "River AI发布开放权重语言模型River-1-Base，拥有100万token上下文、2.66万亿总参数和528亿每token激活参数，权重已上Hugging Face；公司称四人用数周、不到800万美元硬件从零完成训练，并称其在测试中优于所测开放模型。",
+      "type": "model_release",
+      "importance": "P1",
+      "source_published_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "source_url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/"
+    },
+    {
+      "title": "Plaud披露数据泄露：部分用户录音、转写与AI摘要遭访问",
+      "summary": "AI录音设备厂商Plaud披露，公司12月15日检测到网络安全事件，一名未授权者访问了部分客户的某些录音、转写和AI摘要；受影响人数尚未公布，公司称将直接通知受影响用户并免费提供90天服务。",
+      "type": "security",
+      "importance": "P2",
+      "source_published_date": "2027-01-02",
+      "event_date": "2027-01-02",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+  ],
+  "briefs": [
+    {
+      "text": "针对ChatGPT桌面版误上传本地代码事件，OpenAI称已停用相关功能并启动分批删除已收集数据，预计约需5天完成。",
+      "source_published_date": "2027-01-02",
+      "event_date": "2027-01-02",
+      "source_url": "https://www.163.com/dy/article/LFKQ7CB00511CPVM.html?clickfrom=w_tech"
+    },
+    {
+      "text": "全模态大模型企业爱思科技（Agnes AI）正式发布Agnes 3.1系列大模型。",
+      "source_published_date": "2027-01-01",
+      "event_date": "2027-01-01",
+      "source_url": "https://www.qbitai.com/2027/01/520632.html"
+    }
+  ],
+  "deals": []
+}
